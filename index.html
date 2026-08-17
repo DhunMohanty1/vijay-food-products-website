@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<!--
+robots.txt:
+User-agent: *
+Allow: /
+Disallow: /admin/
+Sitemap: https://vijay-food-products.vercel.app/sitemap.xml
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vijay Food Products | Pure Atta, Sattu, Besan & Sooji | Angul, Odisha</title>
+  <meta name="description" content="Vijay Food Products – Manufacturers of pure, chemical-free Atta, Multigrain Sattu (Chhatua), Besan, Sooji & Maida in Angul, Odisha. Natural food for healthy families. Wholesale available.">
+  <meta name="keywords" content="vijay food products, sattu angul, chhatua odisha, pure atta odisha, besan manufacturer angul, sooji odisha, flour mill angul, multigrain sattu, chakki atta odisha, natural food products odisha">
+  <link rel="canonical" href="https://vijay-food-products.vercel.app/">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Vijay Food Products | Pure Atta, Sattu, Besan & Sooji | Angul, Odisha">
+  <meta property="og:description" content="Manufacturers of pure, chemical-free Atta, Multigrain Sattu, Besan, Sooji & Maida in Angul, Odisha. Natural food for healthy families.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vijay-food-products.vercel.app/">
+  <meta property="og:image" content="images/hero-bg.jpg">
+  <meta property="og:locale" content="en_IN">
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vijay Food Products | Angul, Odisha">
+  <meta name="twitter:description" content="Pure, chemical-free flour & grain products from Angul, Odisha.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization","LocalBusiness"],
+        "name": "Vijay Food Products",
+        "url": "https://vijay-food-products.vercel.app/",
+        "telephone": "+919999999999",
+        "email": "info@vijayfoodproducts.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hakimapada",
+          "addressLocality": "Angul",
+          "addressRegion": "Odisha",
+          "postalCode": "759122",
+          "addressCountry": "IN"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": "20.8351", "longitude": "85.0935" },
+        "openingHours": "Mo-Sa 09:00-18:00",
+        "sameAs": []
+      },
+      {
+        "@type": "Product",
+        "name": "Multigrain Sattu (Chhatua)",
+        "description": "Ready-to-eat multigrain sattu powder. Rich in Protein, Fiber & Calcium. Natural instant energy drink.",
+        "brand": { "@type": "Brand", "name": "Vijay Food Products" },
+        "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "priceCurrency": "INR" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What is Sattu (Chhatua)?", "acceptedAnswer": { "@type": "Answer", "text": "Sattu, known as Chhatua in Odisha, is a nutritious roasted multigrain flour made from chickpeas, barley, wheat, and other grains. It is a traditional Indian superfood rich in protein, fiber, and calcium." } },
+          { "@type": "Question", "name": "How to make Sattu drink?", "acceptedAnswer": { "@type": "Answer", "text": "Mix 2-3 tablespoons of Vijay Multigrain Sattu in a glass of cold water. Add a squeeze of lemon, black salt, and roasted cumin powder. Stir well and enjoy an instant energy drink." } },
+          { "@type": "Question", "name": "Is Vijay Sattu good for students?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Vijay Multigrain Sattu is perfect for students. It provides sustained energy release, is rich in brain-boosting protein, and can be prepared in under 2 minutes — ideal for busy mornings." } },
+          { "@type": "Question", "name": "Is wholesale supply available from Vijay Food Products?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, Vijay Food Products offers wholesale and bulk supply of all products including Atta, Sattu, Besan, Sooji, and Maida to kirana stores, restaurants, and distributors across Angul and Odisha." } },
+          { "@type": "Question", "name": "Where is Vijay Food Products located?", "acceptedAnswer": { "@type": "Answer", "text": "Vijay Food Products is located at Hakimapada, Angul, Odisha – 759122. Our flour mill directly supplies fresh-ground products throughout the region." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    /* ---- HOME-PAGE SPECIFIC STYLES ---- */
+
+    /* Hero */
+    .hero { position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; background: linear-gradient(160deg, var(--surface-dark) 0%, #3B1700 50%, #78350F 100%); }
+    .hero-bg { position: absolute; inset: 0; background: url('images/hero-bg.jpg') center/cover no-repeat; opacity: 0.25; }
+    .hero-grain { position: absolute; inset: 0; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E"); opacity: 0.6; pointer-events: none; }
+    .particles { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+    .particle { position: absolute; border-radius: 50%; background: var(--primary); opacity: 0; animation: floatParticle linear infinite; }
+    .hero-content { position: relative; z-index: 5; max-width: 820px; padding: 0 1.5rem; }
+    .hero-eyebrow { display: inline-block; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--primary); background: rgba(245,158,11,0.12); border: 1px solid rgba(245,158,11,0.3); padding: 0.4rem 1rem; border-radius: 99px; margin-bottom: 1.5rem; }
+    .hero-title { font-size: clamp(2.8rem, 6vw, 4.5rem); color: var(--white); line-height: 1.1; margin-bottom: 1.5rem; text-shadow: 0 2px 20px rgba(0,0,0,0.4); }
+    .hero-title span { color: var(--primary); }
+    .hero-sub { font-size: clamp(1rem, 2vw, 1.2rem); color: rgba(255,255,255,0.8); max-width: 600px; margin: 0 auto 2.5rem; }
+    .hero-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .scroll-arrow { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); color: rgba(255,255,255,0.5); animation: pulse 2s infinite; font-size: 1.5rem; }
+
+    /* Stats bar */
+    .stats-bar { background: var(--surface-dark); border-top: 1px solid rgba(255,255,255,0.06); padding: 1.75rem 0; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; text-align: center; }
+    .stat-item { padding: 0.75rem; }
+    .stat-icon { font-size: 1.75rem; margin-bottom: 0.4rem; }
+    .stat-val { display: block; font-weight: 700; font-size: 1.15rem; color: var(--primary); font-family: var(--font-display); }
+    .stat-label { display: block; font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top: 0.15rem; }
+    @media(max-width:768px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    /* Product cards */
+    .prod-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
+    @media(max-width:1024px) { .prod-grid { grid-template-columns: repeat(2,1fr); } }
+    @media(max-width:600px)  { .prod-grid { grid-template-columns: 1fr; } }
+    .prod-card { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition); position: relative; }
+    .prod-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+    .prod-img-wrap { position: relative; height: 220px; overflow: hidden; }
+    .prod-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+    .prod-card:hover .prod-img-wrap img { transform: scale(1.06); }
+    .prod-badge { position: absolute; top: 0.9rem; left: 0.9rem; z-index: 2; }
+    .prod-body { padding: 1.4rem 1.5rem 1.6rem; }
+    .prod-body h3 { font-size: 1.3rem; color: var(--surface-dark); margin-bottom: 0.4rem; }
+    .prod-body h3 small { display: block; font-size: 0.85rem; color: var(--text-light); font-family: var(--font-body); font-weight: 400; margin-top: 0.15rem; }
+    .prod-body p { font-size: 0.9rem; color: var(--text-light); margin-bottom: 1.1rem; line-height: 1.5; }
+    .prod-link { color: var(--secondary); font-weight: 600; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 0.35rem; }
+    .prod-link:hover { color: var(--primary); gap: 0.6rem; }
+
+    /* Why choose us */
+    .why-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; }
+    @media(max-width:1024px) { .why-grid { grid-template-columns: repeat(2,1fr); } }
+    @media(max-width:500px)  { .why-grid { grid-template-columns: 1fr; } }
+    .why-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--radius); padding: 2rem 1.5rem; text-align: center; transition: var(--transition); }
+    .why-card:hover { background: rgba(245,158,11,0.08); border-color: rgba(245,158,11,0.25); }
+    .why-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .why-card h4 { color: var(--primary); font-size: 1.15rem; margin-bottom: 0.5rem; }
+    .why-card p { color: rgba(255,255,255,0.7); font-size: 0.9rem; line-height: 1.6; }
+
+    /* Sattu Spotlight */
+    .sattu-spot { background: linear-gradient(135deg, var(--primary) 0%, #D97706 100%); position: relative; overflow: hidden; }
+    .sattu-spot::before { content: ''; position: absolute; inset: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E"); pointer-events: none; }
+    .sattu-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; position: relative; z-index: 2; }
+    @media(max-width:768px) { .sattu-inner { grid-template-columns: 1fr; gap: 2.5rem; text-align: center; } }
+    .sattu-content h2 { font-size: clamp(2rem, 3.5vw, 3rem); color: var(--surface-dark); margin-bottom: 0.75rem; }
+    .sattu-content > p { font-size: 1.15rem; color: var(--surface-dark); opacity: 0.8; margin-bottom: 1.75rem; }
+    .pills { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.75rem; }
+    @media(max-width:768px) { .pills { justify-content: center; } }
+    .pill { background: rgba(28,10,0,0.12); border: 1.5px solid rgba(28,10,0,0.2); color: var(--surface-dark); padding: 0.4rem 1.1rem; border-radius: 99px; font-weight: 600; font-size: 0.88rem; }
+    .recipe-box { background: rgba(255,255,255,0.35); backdrop-filter: blur(4px); border: 1.5px dashed rgba(28,10,0,0.25); border-radius: 0.75rem; padding: 1.25rem 1.5rem; margin-bottom: 1.75rem; font-size: 0.95rem; color: var(--surface-dark); }
+    .recipe-box strong { display: block; margin-bottom: 0.4rem; }
+    .sattu-stat { font-size: 1.4rem; font-weight: 700; color: var(--surface-dark); margin-bottom: 1.75rem; font-family: var(--font-display); }
+    .sattu-img-wrap { display: flex; justify-content: center; align-items: center; }
+    .sattu-img-wrap img { width: 100%; max-width: 480px; border-radius: 1.25rem; box-shadow: 0 20px 60px rgba(0,0,0,0.2); transition: transform 0.4s; }
+    .sattu-img-wrap img:hover { transform: scale(1.02) rotate(-1deg); }
+
+    /* Testimonials */
+    .testi-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.75rem; }
+    @media(max-width:900px) { .testi-grid { grid-template-columns: repeat(2,1fr); } }
+    @media(max-width:560px)  { .testi-grid { grid-template-columns: 1fr; } }
+    .testi-card { background: var(--white); border-radius: var(--radius); padding: 2rem; box-shadow: var(--shadow-sm); position: relative; transition: var(--transition); }
+    .testi-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+    .testi-quote { font-size: 3.5rem; color: var(--primary); opacity: 0.2; line-height: 1; font-family: serif; position: absolute; top: 1rem; left: 1.25rem; }
+    .testi-text { font-style: italic; color: var(--text-dark); margin-bottom: 1.25rem; position: relative; z-index: 2; line-height: 1.7; }
+    .testi-stars { color: var(--primary); margin-bottom: 0.5rem; font-size: 0.9rem; }
+    .testi-author strong { display: block; color: var(--secondary); font-weight: 700; }
+    .testi-author span { font-size: 0.85rem; color: var(--text-light); }
+
+    /* Wholesale CTA banner */
+    .wholesale-banner { background: linear-gradient(135deg, var(--surface-dark), #3B1700); padding: 4rem 0; text-align: center; }
+    .wholesale-banner h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); color: var(--primary); margin-bottom: 0.75rem; }
+    .wholesale-banner p { color: rgba(255,255,255,0.8); font-size: 1.1rem; margin-bottom: 2rem; }
+    .wholesale-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Vijay <span>Food Products</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html">Contact</a>
+        <a href="tel:+919999999999" class="btn btn-primary nav-cta">📞 Call Now</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ====================================================== HERO -->
+    <section class="hero" aria-label="Hero section">
+      <div class="hero-bg" role="presentation" aria-hidden="true"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="particles" id="particles" aria-hidden="true"></div>
+      <div class="hero-content">
+        <span class="hero-eyebrow fade-in">🌾 Hakimapada, Angul, Odisha</span>
+        <h1 class="hero-title fade-in">Pure Grains,<br><span>Healthy Families</span></h1>
+        <p class="hero-sub fade-in">From the flour mills of Angul, Odisha — bringing natural, chemical-free food products to your kitchen since 1994.</p>
+        <div class="hero-btns fade-in">
+          <a href="products.html" class="btn btn-primary">Shop Products</a>
+          <a href="wholesale.html" class="btn btn-outline-cream">Wholesale Enquiry</a>
+        </div>
+      </div>
+      <div class="scroll-arrow" aria-hidden="true">↓</div>
+    </section>
+
+    <!-- ====================================================== STATS BAR -->
+    <div class="stats-bar">
+      <div class="container stats-grid">
+        <div class="stat-item fade-in"><div class="stat-icon">🌾</div><span class="stat-val">15+</span><span class="stat-label">Products</span></div>
+        <div class="stat-item fade-in"><div class="stat-icon">❤️</div><span class="stat-val">Trusted</span><span class="stat-label">Odisha's Favourite</span></div>
+        <div class="stat-item fade-in"><div class="stat-icon">🌿</div><span class="stat-val">100%</span><span class="stat-label">Natural & Chemical-free</span></div>
+        <div class="stat-item fade-in"><div class="stat-icon">📦</div><span class="stat-val">Bulk</span><span class="stat-label">Wholesale Available</span></div>
+      </div>
+    </div>
+
+    <!-- ====================================================== FEATURED PRODUCTS -->
+    <section class="section-pad" aria-labelledby="products-heading">
+      <div class="container">
+        <div class="text-center">
+          <h2 id="products-heading" class="section-title fade-in">Our Featured Products</h2>
+          <p class="section-sub fade-in">Finest quality grains milled to perfection in Angul, Odisha</p>
+        </div>
+        <div class="prod-grid">
+
+          <!-- Sattu -->
+          <article class="prod-card fade-in">
+            <div class="prod-img-wrap">
+              <img src="images/sattu.jpg" alt="Vijay Multigrain Sattu Chhatua - Protein rich natural energy drink from Angul Odisha" width="400" height="220" loading="lazy">
+              <div class="prod-badge"><span class="badge badge-dark">⭐ Student Favourite</span></div>
+            </div>
+            <div class="prod-body">
+              <h3>Multigrain Sattu <small>(Chhatua / ଛତୁଆ)</small></h3>
+              <p>Instant Energy Drink · Rich in Protein, Fiber & Calcium</p>
+              <a href="products.html#sattu" class="prod-link">Know More →</a>
+            </div>
+          </article>
+
+          <!-- Atta -->
+          <article class="prod-card fade-in">
+            <div class="prod-img-wrap">
+              <img src="images/atta.jpg" alt="Vijay Chakki Fresh Whole Wheat Atta - 100% atta no maida soft rotis" width="400" height="220" loading="lazy">
+            </div>
+            <div class="prod-body">
+              <h3>Whole Wheat Chakki Fresh Atta <small>(ଆଟା)</small></h3>
+              <p>100% Atta, 0% Maida — Soft rotis every time</p>
+              <a href="products.html#atta" class="prod-link">Know More →</a>
+            </div>
+          </article>
+
+          <!-- Besan -->
+          <article class="prod-card fade-in">
+            <div class="prod-img-wrap">
+              <img src="images/besan.jpg" alt="Vijay Matar Besan gram flour perfect for pakodas and chillas" width="400" height="220" loading="lazy">
+              <div class="prod-badge"><span class="badge badge-amber">30 Years Legacy</span></div>
+            </div>
+            <div class="prod-body">
+              <h3>Matar Besan <small>(ବେସନ)</small></h3>
+              <p>Perfect for pakodas, chillas & sweets</p>
+              <a href="products.html#besan" class="prod-link">Know More →</a>
+            </div>
+          </article>
+
+          <!-- Sooji -->
+          <article class="prod-card fade-in">
+            <div class="prod-img-wrap">
+              <img src="images/sooji.jpg" alt="Vijay Sooji Rava semolina for healthy wholesome breakfast" width="400" height="220" loading="lazy">
+            </div>
+            <div class="prod-body">
+              <h3>Sooji <small>(Rava / ସୁଜି)</small></h3>
+              <p>For a healthy & wholesome breakfast delight</p>
+              <a href="products.html#sooji" class="prod-link">Know More →</a>
+            </div>
+          </article>
+
+          <!-- Mandia -->
+          <article class="prod-card fade-in">
+            <div class="prod-img-wrap">
+              <img src="images/mandia.jpg" alt="Vijay Mandia Powder Ragi Flour rich in iron calcium and protein" width="400" height="220" loading="lazy">
+              <div class="prod-badge"><span class="badge badge-green">Superfood</span></div>
+            </div>
+            <div class="prod-body">
+              <h3>Mandia Powder <small>(Ragi / ମାଣ୍ଡିଆ)</small></h3>
+              <p>Rich in Iron, Calcium & Protein</p>
+              <a href="products.html#mandia" class="prod-link">Know More →</a>
+            </div>
+          </article>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================== WHY CHOOSE US -->
+    <section class="section-pad bg-dark" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="text-center">
+          <h2 id="why-heading" class="section-title fade-in">Why Choose Vijay Food Products?</h2>
+          <p class="section-sub fade-in" style="color:rgba(255,255,255,0.6);">Our promise to every family across Odisha</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card fade-in"><div class="why-icon">🌾</div><h4>100% Natural</h4><p>No artificial preservatives, colours, or chemicals — just pure wholesome grains.</p></div>
+          <div class="why-card fade-in"><div class="why-icon">🏭</div><h4>Direct from Mill</h4><p>Fresh grinding at our Angul facility. No middlemen, directly to your kitchen.</p></div>
+          <div class="why-card fade-in"><div class="why-icon">🌍</div><h4>Local Odisha Brand</h4><p>Supporting local farming communities of Angul and contributing to the Odia economy.</p></div>
+          <div class="why-card fade-in"><div class="why-icon">📦</div><h4>Wholesale Available</h4><p>Reliable bulk supply for kirana stores, restaurants & caterers at great prices.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================== SATTU SPOTLIGHT -->
+    <section class="sattu-spot section-pad" aria-labelledby="sattu-heading">
+      <div class="container">
+        <div class="sattu-inner">
+          <div class="sattu-content fade-in-left">
+            <span class="badge badge-dark" style="margin-bottom:1rem;">🔥 India's Original Superfood</span>
+            <h2 id="sattu-heading">Sattu — The Original Indian Superfood</h2>
+            <p>Instant energy drink for students, gym-goers & working professionals</p>
+            <div class="pills">
+              <span class="pill">💪 High Protein</span>
+              <span class="pill">⚡ Instant Energy</span>
+              <span class="pill">🌿 100% Natural</span>
+              <span class="pill">❄️ Cooling Effect</span>
+            </div>
+            <div class="recipe-box">
+              <strong>⚡ Quick Energy Drink Recipe:</strong>
+              Mix 2 tbsp Vijay Sattu in cold water + squeeze lemon + pinch of black salt = refreshing instant energy drink! Ready in 60 seconds.
+            </div>
+            <p class="sattu-stat">One glass = Complete Nutrition 🥤</p>
+            <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+              <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20order%20Vijay%20Multigrain%20Sattu%20(Chhatua)" target="_blank" rel="noopener" class="btn btn-dark">Order Sattu Now</a>
+              <a href="products.html#sattu" class="btn btn-outline-amber" style="border-color:var(--surface-dark); color:var(--surface-dark);">Know More</a>
+            </div>
+          </div>
+          <div class="sattu-img-wrap fade-in-right">
+            <img src="images/sattu.jpg" alt="Vijay Multigrain Sattu Chhatua package with sattu drink and wheat" width="480" height="320" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================== TESTIMONIALS -->
+    <section class="section-pad" style="background: var(--white);" aria-labelledby="testi-heading">
+      <div class="container">
+        <div class="text-center">
+          <h2 id="testi-heading" class="section-title fade-in">What Our Customers Say</h2>
+          <p class="section-sub fade-in">Trusted by families across Odisha since 1994</p>
+        </div>
+        <div class="testi-grid">
+          <div class="testi-card fade-in">
+            <div class="testi-quote" aria-hidden="true">"</div>
+            <p class="testi-text">The Chhatua (Sattu) from Vijay is so fresh and pure. My children have it every morning before school and they stay energetic all day. I trust no other brand for our family's health.</p>
+            <div class="testi-stars" aria-label="5 stars">★★★★★</div>
+            <div class="testi-author"><strong>Manaswini Sahoo</strong><span>Housewife, Angul</span></div>
+          </div>
+          <div class="testi-card fade-in">
+            <div class="testi-quote" aria-hidden="true">"</div>
+            <p class="testi-text">We have been buying Vijay Chakki Fresh Atta for 3 years. The rotis come out soft and stay soft even for 4–5 hours. You can actually taste the freshness. Superb quality!</p>
+            <div class="testi-stars" aria-label="5 stars">★★★★★</div>
+            <div class="testi-author"><strong>Rakesh Mohanty</strong><span>Teacher, Cuttack</span></div>
+          </div>
+          <div class="testi-card fade-in">
+            <div class="testi-quote" aria-hidden="true">"</div>
+            <p class="testi-text">As a kirana store owner, I recommend Vijay products to all my customers. Their Matar Besan makes the best pakodas — my customers come back asking for this brand specifically.</p>
+            <div class="testi-stars" aria-label="5 stars">★★★★★</div>
+            <div class="testi-author"><strong>Suresh Kumar Nayak</strong><span>Kirana Store Owner, Sambalpur</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================== WHOLESALE BANNER -->
+    <section class="wholesale-banner" aria-labelledby="ws-heading">
+      <div class="container">
+        <h2 id="ws-heading">Kirana Store? Retail Shop? Restaurant?</h2>
+        <p>Get competitive wholesale pricing on all Vijay Food Products — delivered to Angul, Sambalpur, Cuttack & beyond.</p>
+        <div class="wholesale-btns">
+          <a href="tel:+919999999999" class="btn btn-primary">📞 Call +91 99999 99999</a>
+          <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20wholesale%20pricing%20from%20Vijay%20Food%20Products" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 WhatsApp Us</a>
+          <a href="wholesale.html" class="btn btn-outline-cream">View Wholesale Details</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Vijay <span>Food Products</span></a>
+          <p>Pure from the Fields of Odisha.<br>Bringing chemical-free flour & grain products to your kitchen since 1994. Proudly manufactured in Hakimapada, Angul, Odisha.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="products.html#sattu">Multigrain Sattu</a></li>
+            <li><a href="products.html#atta">Chakki Fresh Atta</a></li>
+            <li><a href="products.html#besan">Matar Besan</a></li>
+            <li><a href="products.html#sooji">Sooji (Rava)</a></li>
+            <li><a href="products.html#mandia">Mandia Powder</a></li>
+            <li><a href="products.html#maida">Maida</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="wholesale.html">Wholesale</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item"><span class="icon">📍</span><span>Hakimapada, Angul,<br>Odisha – 759122</span></div>
+          <div class="footer-contact-item"><span class="icon">📞</span><a href="tel:+919999999999">+91 99999 99999</a></div>
+          <div class="footer-contact-item"><span class="icon">✉️</span><a href="mailto:info@vijayfoodproducts.com">info@vijayfoodproducts.com</a></div>
+          <div class="footer-contact-item"><span class="icon">🕐</span><span>Mon–Sat: 9am – 6pm</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Vijay Food Products. All rights reserved. Manufactured in Angul, Odisha.</p>
+        <p>Made with ❤️ in Odisha</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/919999999999?text=Hi%2C%20I%27m%20interested%20in%20Vijay%20Food%20Products" target="_blank" rel="noopener" class="floating-wa" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm4.95 13.44c-.23.63-1.33 1.21-1.84 1.27-.47.06-1.09.08-1.74-.11-.4-.12-.91-.28-1.57-.55-2.75-1.19-4.55-3.96-4.69-4.14-.14-.18-1.1-1.46-1.1-2.79s.69-1.97.95-2.24c.23-.24.5-.3.67-.3l.48.01c.15.01.36-.06.56.43.21.5.72 1.75.78 1.88.07.13.11.28.02.45-.09.17-.14.28-.27.44-.14.16-.29.35-.42.47-.13.13-.27.27-.12.53.16.26.69 1.14 1.49 1.85.73.65 1.35.85 1.54.95.19.1.3.08.41-.05.12-.14.51-.59.65-.8.14-.21.27-.17.46-.1.18.07 1.17.55 1.37.65.2.1.33.15.38.23.05.1.05.57-.17 1.2z"/></svg>
+  </a>
+
+  <!-- Back to top -->
+  <button id="backTop" class="back-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Particle generator for hero
+    (function() {
+      const container = document.getElementById('particles');
+      if (!container) return;
+      for (let i = 0; i < 18; i++) {
+        const p = document.createElement('div');
+        p.className = 'particle';
+        const size = Math.random() * 14 + 4;
+        p.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;animation-delay:${Math.random()*15}s;animation-duration:${Math.random()*12+14}s;opacity:0;`;
+        container.appendChild(p);
+      }
+    })();
+  </script>
+</body>
+</html>

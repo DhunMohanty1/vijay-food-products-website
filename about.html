@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Vijay Food Products | Flour Mill Angul, Odisha Since 1994</title>
+  <meta name="description" content="Learn the story of Vijay Food Products — a family-run flour mill in Hakimapada, Angul, Odisha, committed to providing pure, natural, chemical-free food products since 1994.">
+  <link rel="canonical" href="https://vijay-food-products.vercel.app/about.html">
+  <meta property="og:title" content="About Vijay Food Products | Family Flour Mill Angul Odisha">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* ABOUT PAGE */
+    .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-bottom: 5rem; }
+    @media(max-width:768px) { .story-grid { grid-template-columns: 1fr; gap: 2.5rem; } }
+    .story-img { border-radius: 1.25rem; overflow: hidden; box-shadow: var(--shadow-lg); }
+    .story-img img { width: 100%; height: 380px; object-fit: cover; }
+    .story-img-placeholder { width: 100%; height: 380px; background: linear-gradient(135deg, var(--primary), var(--secondary)); border-radius: 1.25rem; display: flex; align-items: center; justify-content: center; font-size: 8rem; box-shadow: var(--shadow-lg); }
+    .story-text h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); color: var(--primary); margin-bottom: 1rem; }
+    .story-text p { color: var(--text-dark); margin-bottom: 1rem; font-size: 1rem; line-height: 1.8; }
+    .story-highlight { background: var(--surface-dark); color: var(--primary); padding: 1.25rem 1.5rem; border-radius: 0.75rem; font-family: var(--font-display); font-size: 1.3rem; font-style: italic; margin: 1.5rem 0; border-left: 4px solid var(--primary); }
+
+    /* Process steps */
+    .process-section { background: var(--surface-dark); }
+    .process-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 2rem; }
+    @media(max-width:900px) { .process-grid { grid-template-columns: repeat(2,1fr); } }
+    @media(max-width:480px) { .process-grid { grid-template-columns: 1fr; } }
+    .process-step { text-align: center; padding: 1.5rem 1rem; position: relative; }
+    .process-step:not(:last-child)::after { content: '→'; position: absolute; right: -1rem; top: 2.5rem; font-size: 1.5rem; color: var(--primary); opacity: 0.5; }
+    @media(max-width:900px) { .process-step::after { display: none; } }
+    .step-num { width: 70px; height: 70px; border-radius: 50%; background: var(--primary); color: var(--surface-dark); font-size: 2rem; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-weight: 900; font-family: var(--font-display); }
+    .process-step h3 { color: var(--primary); font-size: 1.15rem; margin-bottom: 0.5rem; }
+    .process-step p { color: rgba(255,255,255,0.7); font-size: 0.9rem; line-height: 1.6; }
+
+    /* Values */
+    .values-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.75rem; }
+    @media(max-width:900px) { .values-grid { grid-template-columns: repeat(2,1fr); } }
+    @media(max-width:480px) { .values-grid { grid-template-columns: 1fr; } }
+    .value-card { background: var(--white); border-radius: var(--radius); padding: 2rem 1.5rem; text-align: center; box-shadow: var(--shadow-sm); transition: var(--transition); border-top: 4px solid var(--primary); }
+    .value-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+    .value-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .value-card h3 { color: var(--surface-dark); font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .value-card p { color: var(--text-light); font-size: 0.9rem; line-height: 1.6; }
+
+    /* Milestone banner */
+    .milestone { background: linear-gradient(135deg, var(--primary), #D97706); padding: 3rem 0; text-align: center; }
+    .milestone h2 { font-size: clamp(2rem, 4vw, 3rem); color: var(--surface-dark); margin-bottom: 0.5rem; }
+    .milestone p { font-size: 1.2rem; color: var(--surface-dark); opacity: 0.8; }
+
+    /* Team section */
+    .team-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; }
+    @media(max-width:768px) { .team-grid { grid-template-columns: repeat(2,1fr); } }
+    @media(max-width:480px) { .team-grid { grid-template-columns: 1fr; } }
+    .team-card { background: var(--white); border-radius: var(--radius); padding: 2rem; text-align: center; box-shadow: var(--shadow-sm); }
+    .team-avatar { width: 90px; height: 90px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--secondary)); display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin: 0 auto 1rem; }
+    .team-card h3 { color: var(--surface-dark); margin-bottom: 0.25rem; }
+    .team-card span { color: var(--primary); font-size: 0.9rem; font-weight: 600; }
+    .team-card p { color: var(--text-light); font-size: 0.88rem; margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Vijay <span>Food Products</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html" class="active">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html">Contact</a>
+        <a href="tel:+919999999999" class="btn btn-primary nav-cta">📞 Call Now</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › About Us</nav>
+        <h1>Our Story — From Fields to Families</h1>
+        <p>Three decades of trust, purity, and passion for quality food from the heart of Angul, Odisha.</p>
+      </div>
+    </header>
+
+    <!-- Brand Story -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-img fade-in-left">
+            <img src="images/hero-bg.jpg" alt="Wheat fields of Odisha at golden hour — representing the purity behind Vijay Food Products" width="600" height="380" loading="lazy">
+          </div>
+          <div class="story-text fade-in-right">
+            <h2>Born from Odisha's Golden Fields</h2>
+            <p>In 1994, Shri Vijay Kumar Sahu started a small flour mill in Hakimapada, Angul with one dream: to bring honest, chemical-free food to every Odia family's kitchen. Armed with traditional knowledge of grain processing and an unshakeable belief in purity, he invested in quality stone-grinding machinery and built personal relationships with local farmers.</p>
+            <p>What began as a neighbourhood mill serving a few households quickly grew into Angul's most trusted name for flour and grain products. Word spread not through advertisements, but through the taste, freshness, and trust of every packet of atta, every bag of sattu.</p>
+            <div class="story-highlight">"We don't just make flour — we make the foundation of every family's meal."</div>
+            <p>Today, Vijay Food Products serves thousands of households, kirana stores, and restaurants across Odisha, with the same commitment to purity and quality that started it all over 30 years ago.</p>
+          </div>
+        </div>
+
+        <div class="story-grid" style="margin-bottom:0;">
+          <div class="story-text fade-in-left">
+            <h2>From Local Farmers to Your Kitchen</h2>
+            <p>We believe the best food starts with the best ingredients. That's why we partner exclusively with local Odia farmers who grow crops using traditional, sustainable methods. Our sourcing philosophy is simple: know your farmer, know your grain.</p>
+            <p>Every batch of wheat, chickpea, ragi, and matar that enters our mill is hand-inspected and sorted. We support local agriculture, pay fair prices, and in turn receive the finest quality raw materials that result in unbeatable quality products for your family.</p>
+            <p>This direct farm-to-mill-to-home supply chain means <strong>no unnecessary storage delays, no chemical treatments, and no compromise on freshness.</strong></p>
+          </div>
+          <div class="story-img fade-in-right" style="background: linear-gradient(135deg, #FEF3C7, #FDE68A); height: 380px; border-radius: 1.25rem; display: flex; align-items: center; justify-content: center; font-size: 6rem; box-shadow: var(--shadow-lg);">
+            🌾
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Milestone Banner -->
+    <div class="milestone">
+      <div class="container">
+        <h2>🎉 Celebrating 30+ Years of Pure Goodness</h2>
+        <p>From one mill in Angul to thousands of kitchens across Odisha — thank you for trusting Vijay Food Products.</p>
+      </div>
+    </div>
+
+    <!-- Manufacturing Process -->
+    <section class="section-pad process-section" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="text-center">
+          <h2 id="process-heading" class="section-title fade-in">Our Manufacturing Process</h2>
+          <p class="section-sub fade-in" style="color:rgba(255,255,255,0.6);">Four steps that guarantee purity in every pack</p>
+        </div>
+        <div class="process-grid">
+          <div class="process-step fade-in">
+            <div class="step-num">1</div>
+            <h3>Sourcing</h3>
+            <p>Premium grains selected directly from trusted local farmers in Angul & surrounding districts of Odisha.</p>
+          </div>
+          <div class="process-step fade-in">
+            <div class="step-num">2</div>
+            <h3>Cleaning</h3>
+            <p>Multi-stage sortex cleaning removes all dust, stones, and impurities. Only the finest grains move forward.</p>
+          </div>
+          <div class="process-step fade-in">
+            <div class="step-num">3</div>
+            <h3>Grinding</h3>
+            <p>Slow stone-grinding at controlled temperatures preserves natural oils, vitamins, and nutrients in the flour.</p>
+          </div>
+          <div class="process-step fade-in">
+            <div class="step-num">4</div>
+            <h3>Packaging</h3>
+            <p>Hygienic, food-grade moisture-proof packaging locks in freshness and delivers quality to your doorstep.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="section-pad" aria-labelledby="values-heading">
+      <div class="container">
+        <div class="text-center">
+          <h2 id="values-heading" class="section-title fade-in">Our Core Values</h2>
+          <p class="section-sub fade-in">The principles that guide everything we do at Vijay Food Products</p>
+        </div>
+        <div class="values-grid">
+          <div class="value-card fade-in"><div class="value-icon">🌿</div><h3>Purity</h3><p>Zero artificial additives, preservatives, or chemicals. What you see is what you get — pure, honest food.</p></div>
+          <div class="value-card fade-in"><div class="value-icon">⭐</div><h3>Quality</h3><p>Rigorous quality control at every step — from sourcing to packaging — ensuring consistently excellent products.</p></div>
+          <div class="value-card fade-in"><div class="value-icon">🤝</div><h3>Community</h3><p>Supporting local Odia farmers, creating local employment, and giving back to the Angul community we call home.</p></div>
+          <div class="value-card fade-in"><div class="value-icon">💎</div><h3>Trust</h3><p>30+ years of trust built one bag at a time. Our reputation is our most precious asset and we protect it every day.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section-pad" style="background: var(--white);" aria-labelledby="team-heading">
+      <div class="container">
+        <div class="text-center">
+          <h2 id="team-heading" class="section-title fade-in">Meet Our Team</h2>
+          <p class="section-sub fade-in">The dedicated people behind every pure product</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-card fade-in">
+            <div class="team-avatar">👨‍💼</div>
+            <h3>Vijay Kumar Sahu</h3>
+            <span>Founder & Managing Director</span>
+            <p>30+ years of expertise in grain processing and quality food manufacturing. The visionary behind Vijay Food Products.</p>
+          </div>
+          <div class="team-card fade-in">
+            <div class="team-avatar">👩‍💼</div>
+            <h3>Anita Sahu</h3>
+            <span>Director – Quality & Operations</span>
+            <p>Ensures every product meets the highest standards of purity and quality before it reaches your kitchen.</p>
+          </div>
+          <div class="team-card fade-in">
+            <div class="team-avatar">👨‍🔧</div>
+            <h3>Rajesh Panda</h3>
+            <span>Head of Mill Operations</span>
+            <p>15 years of experience overseeing the grain cleaning, grinding, and packaging processes at our Angul facility.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo">Vijay <span>Food Products</span></a><p>Pure from the Fields of Odisha. Proudly manufactured in Hakimapada, Angul, Odisha since 1994.</p></div>
+        <div class="footer-col"><h4>Products</h4><ul><li><a href="products.html#sattu">Multigrain Sattu</a></li><li><a href="products.html#atta">Chakki Fresh Atta</a></li><li><a href="products.html#besan">Matar Besan</a></li><li><a href="products.html#sooji">Sooji (Rava)</a></li><li><a href="products.html#mandia">Mandia Powder</a></li><li><a href="products.html#maida">Maida</a></li></ul></div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="wholesale.html">Wholesale</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Contact Us</h4><div class="footer-contact-item"><span class="icon">📍</span><span>Hakimapada, Angul, Odisha – 759122</span></div><div class="footer-contact-item"><span class="icon">📞</span><a href="tel:+919999999999">+91 99999 99999</a></div><div class="footer-contact-item"><span class="icon">✉️</span><a href="mailto:info@vijayfoodproducts.com">info@vijayfoodproducts.com</a></div></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 Vijay Food Products. All rights reserved. Manufactured in Angul, Odisha.</p><p>Made with ❤️ in Odisha</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919999999999?text=Hi%2C%20I%27m%20interested%20in%20Vijay%20Food%20Products" target="_blank" rel="noopener" class="floating-wa" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm4.95 13.44c-.23.63-1.33 1.21-1.84 1.27-.47.06-1.09.08-1.74-.11-.4-.12-.91-.28-1.57-.55-2.75-1.19-4.55-3.96-4.69-4.14-.14-.18-1.1-1.46-1.1-2.79s.69-1.97.95-2.24c.23-.24.5-.3.67-.3l.48.01c.15.01.36-.06.56.43.21.5.72 1.75.78 1.88.07.13.11.28.02.45-.09.17-.14.28-.27.44-.14.16-.29.35-.42.47-.13.13-.27.27-.12.53.16.26.69 1.14 1.49 1.85.73.65 1.35.85 1.54.95.19.1.3.08.41-.05.12-.14.51-.59.65-.8.14-.21.27-.17.46-.1.18.07 1.17.55 1.37.65.2.1.33.15.38.23.05.1.05.57-.17 1.2z"/></svg></a>
+  <button id="backTop" class="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg></button>
+  <script src="js/main.js"></script>
+</body>
+</html>

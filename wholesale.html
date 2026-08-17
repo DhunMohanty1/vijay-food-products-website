@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wholesale | Vijay Food Products | Bulk Flour Supply Angul, Odisha</title>
+  <meta name="description" content="Partner with Vijay Food Products for bulk wholesale supply of Atta, Sattu, Besan, Sooji & Maida in Angul, Odisha. Competitive pricing for kirana stores, restaurants & distributors.">
+  <link rel="canonical" href="https://vijay-food-products.vercel.app/wholesale.html">
+  <meta property="og:title" content="Wholesale Flour Supply | Vijay Food Products Angul Odisha">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* WHOLESALE PAGE */
+    .ws-hero-section { background: linear-gradient(135deg, var(--primary) 0%, #D97706 100%); padding: 9rem 0 5rem; text-align: center; position: relative; overflow: hidden; }
+    .ws-hero-section::before { content: ''; position: absolute; inset: 0; background: url('../images/hero-bg.jpg') center/cover; opacity: 0.1; }
+    .ws-hero-section .container { position: relative; z-index: 2; }
+    .ws-hero-section h1 { font-size: clamp(2rem, 4vw, 3.5rem); color: var(--surface-dark); margin-bottom: 1rem; }
+    .ws-hero-section p { font-size: 1.2rem; color: var(--surface-dark); opacity: 0.85; max-width: 600px; margin: 0 auto 2rem; }
+
+    /* Benefits grid */
+    .benefits-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; }
+    @media(max-width:900px) { .benefits-grid { grid-template-columns: repeat(2,1fr); } }
+    @media(max-width:480px) { .benefits-grid { grid-template-columns: 1fr; } }
+    .benefit-card { background: var(--white); border-radius: var(--radius); padding: 2rem 1.5rem; text-align: center; box-shadow: var(--shadow-sm); border-top: 4px solid var(--primary); transition: var(--transition); }
+    .benefit-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+    .benefit-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .benefit-card h3 { color: var(--surface-dark); font-size: 1.1rem; margin-bottom: 0.5rem; }
+    .benefit-card p { color: var(--text-light); font-size: 0.9rem; }
+
+    /* Catalogue table */
+    .catalogue-table { width: 100%; border-collapse: collapse; background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm); }
+    .catalogue-table th { background: var(--surface-dark); color: var(--primary); padding: 1rem 1.25rem; text-align: left; font-family: var(--font-body); font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .catalogue-table td { padding: 0.9rem 1.25rem; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.95rem; }
+    .catalogue-table tr:last-child td { border-bottom: none; }
+    .catalogue-table tr:hover td { background: rgba(245,158,11,0.05); }
+    .catalogue-table .prod-name { font-weight: 600; color: var(--surface-dark); }
+    .min-order { display: inline-block; background: rgba(22,101,52,0.1); color: var(--accent-green); font-size: 0.8rem; font-weight: 600; padding: 0.2rem 0.6rem; border-radius: 99px; }
+
+    /* Form layout */
+    .ws-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+    @media(max-width:900px) { .ws-layout { grid-template-columns: 1fr; } }
+    .ws-info { background: var(--surface-dark); color: var(--white); padding: 2.5rem; border-radius: var(--radius); }
+    .ws-info h2 { color: var(--primary); margin-bottom: 1.25rem; }
+    .ws-check-list li { display: flex; gap: 0.75rem; margin-bottom: 1rem; color: rgba(255,255,255,0.85); }
+    .ws-check-list li::before { content: '✓'; color: var(--primary); font-weight: 700; flex-shrink: 0; }
+    .checkbox-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+    .checkbox-label { display: flex; align-items: center; gap: 0.5rem; font-weight: 400; font-size: 0.95rem; cursor: pointer; }
+    .checkbox-label input { accent-color: var(--primary); width: 16px; height: 16px; }
+    .ws-contact-chips { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
+    .ws-chip { display: flex; align-items: center; gap: 0.5rem; background: rgba(245,158,11,0.12); border: 1px solid rgba(245,158,11,0.2); color: var(--bg-cream); padding: 0.5rem 1rem; border-radius: 99px; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <nav class="navbar scrolled" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Vijay <span>Food Products</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="wholesale.html" class="active">Wholesale</a>
+        <a href="contact.html">Contact</a>
+        <a href="tel:+919999999999" class="btn btn-primary nav-cta">📞 Call Now</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- Wholesale Hero -->
+    <section class="ws-hero-section" aria-labelledby="ws-hero-heading">
+      <div class="container">
+        <span class="badge badge-dark" style="margin-bottom:1.25rem; display:inline-block; font-size:0.9rem;">🤝 B2B Wholesale Partnership</span>
+        <h1 id="ws-hero-heading">Partner with Vijay Food Products</h1>
+        <p>Reliable bulk supply of pure, natural flour and grain products — straight from our Angul mill to your store or restaurant.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="#ws-form" class="btn btn-dark">Submit Wholesale Enquiry</a>
+          <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20wholesale%20pricing%20from%20Vijay%20Food%20Products" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 WhatsApp Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partner Benefits -->
+    <section class="section-pad" aria-labelledby="benefits-heading">
+      <div class="container">
+        <div class="text-center">
+          <h2 id="benefits-heading" class="section-title fade-in">Why Retail Partners Choose Vijay</h2>
+          <p class="section-sub fade-in">Trusted by kirana stores, supermarkets, and caterers across Odisha</p>
+        </div>
+        <div class="benefits-grid">
+          <div class="benefit-card fade-in"><div class="benefit-icon">💰</div><h3>Competitive Pricing</h3><p>Best-in-market B2B rates with attractive margins for retailers and distributors.</p></div>
+          <div class="benefit-card fade-in"><div class="benefit-icon">🚚</div><h3>Regular Supply</h3><p>Consistent, on-time delivery across Angul, Sambalpur, Cuttack, and nearby districts.</p></div>
+          <div class="benefit-card fade-in"><div class="benefit-icon">🌿</div><h3>Assured Purity</h3><p>100% natural, chemical-free products that your customers will ask for by name.</p></div>
+          <div class="benefit-card fade-in"><div class="benefit-icon">📦</div><h3>Full Product Range</h3><p>All products available in bulk — Atta, Sattu, Besan, Sooji, Maida, Mandia Powder.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalogue -->
+    <section class="section-pad" style="background: var(--white);" aria-labelledby="catalogue-heading">
+      <div class="container">
+        <div class="text-center">
+          <h2 id="catalogue-heading" class="section-title fade-in">Product Catalogue & Bulk SKUs</h2>
+          <p class="section-sub fade-in">All products available for wholesale. Contact us for current pricing.</p>
+        </div>
+        <div class="fade-in" style="overflow-x:auto; border-radius: var(--radius); box-shadow: var(--shadow-md);">
+          <table class="catalogue-table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Available Pack Sizes</th>
+                <th>Bulk SKUs</th>
+                <th>Min. Order</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="prod-name">🥤 Multigrain Sattu (Chhatua)</td>
+                <td>500g, 1kg</td>
+                <td>5kg, 10kg, 25kg sacks</td>
+                <td><span class="min-order">5 kg</span></td>
+              </tr>
+              <tr>
+                <td class="prod-name">🌾 Chakki Fresh Atta</td>
+                <td>1kg, 5kg</td>
+                <td>10kg, 25kg, 50kg sacks</td>
+                <td><span class="min-order">25 kg</span></td>
+              </tr>
+              <tr>
+                <td class="prod-name">🥣 Matar Besan</td>
+                <td>500g, 1kg</td>
+                <td>5kg, 25kg sacks</td>
+                <td><span class="min-order">5 kg</span></td>
+              </tr>
+              <tr>
+                <td class="prod-name">🍚 Sooji (Rava)</td>
+                <td>500g, 1kg</td>
+                <td>5kg, 25kg sacks</td>
+                <td><span class="min-order">5 kg</span></td>
+              </tr>
+              <tr>
+                <td class="prod-name">🌰 Mandia Powder (Ragi)</td>
+                <td>500g, 1kg</td>
+                <td>5kg, 10kg sacks</td>
+                <td><span class="min-order">5 kg</span></td>
+              </tr>
+              <tr>
+                <td class="prod-name">🥖 Maida</td>
+                <td>500g, 1kg, 5kg</td>
+                <td>25kg, 50kg sacks</td>
+                <td><span class="min-order">25 kg</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="text-align:center; margin-top:1rem; color:var(--text-light); font-size:0.9rem;">📞 Call us at <a href="tel:+919999999999" style="color:var(--secondary); font-weight:600;">+91 99999 99999</a> for current wholesale pricing and availability.</p>
+      </div>
+    </section>
+
+    <!-- Wholesale Enquiry Form -->
+    <section class="section-pad" id="ws-form" aria-labelledby="ws-form-heading">
+      <div class="container">
+        <div class="text-center">
+          <h2 id="ws-form-heading" class="section-title fade-in">Submit Your Wholesale Enquiry</h2>
+          <p class="section-sub fade-in">Fill the form below and our team will get back to you within 24 hours.</p>
+        </div>
+        <div class="ws-layout">
+          <div class="ws-info fade-in-left">
+            <h2>Why Partner With Us?</h2>
+            <ul class="ws-check-list">
+              <li>Direct supply from our Angul mill — no middlemen</li>
+              <li>Freshly ground products with maximum shelf life</li>
+              <li>Flexible order quantities to suit your needs</li>
+              <li>Dedicated account support for retail partners</li>
+              <li>Serving Angul, Sambalpur, Cuttack, Bhubaneswar & beyond</li>
+              <li>Consistent quality that keeps your customers coming back</li>
+            </ul>
+            <div class="ws-contact-chips">
+              <span class="ws-chip">📞 +91 99999 99999</span>
+              <span class="ws-chip">✉️ info@vijayfoodproducts.com</span>
+            </div>
+            <div style="margin-top: 2rem; padding: 1.25rem; background: rgba(245,158,11,0.1); border-radius: 0.75rem; border: 1px solid rgba(245,158,11,0.2);">
+              <p style="color: var(--primary); font-weight: 700; margin-bottom: 0.5rem;">📍 Our Mill Location</p>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.92rem;">Vijay Food Products<br>Hakimapada, Angul, Odisha – 759122</p>
+            </div>
+          </div>
+
+          <form class="form-card fade-in-right" onsubmit="handleWsSubmit(event)">
+            <h3 class="form-title">Wholesale Enquiry Form</h3>
+
+            <div class="form-group">
+              <label for="bname">Business / Store Name *</label>
+              <input type="text" id="bname" name="bname" class="form-control" placeholder="e.g., Raju Kirana Store" required>
+            </div>
+
+            <div class="form-group">
+              <label for="cname">Contact Person *</label>
+              <input type="text" id="cname" name="cname" class="form-control" placeholder="Your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="wphone">Phone Number *</label>
+              <input type="tel" id="wphone" name="wphone" class="form-control" placeholder="+91 XXXXX XXXXX" required pattern="[0-9+\-\s]{10,15}">
+            </div>
+
+            <div class="form-group">
+              <label for="wcity">City / District *</label>
+              <input type="text" id="wcity" name="wcity" class="form-control" placeholder="e.g., Angul, Sambalpur, Cuttack" required>
+            </div>
+
+            <div class="form-group">
+              <label>Products Needed</label>
+              <div class="checkbox-grid">
+                <label class="checkbox-label"><input type="checkbox" name="products" value="sattu"> Sattu (Chhatua)</label>
+                <label class="checkbox-label"><input type="checkbox" name="products" value="atta"> Chakki Atta</label>
+                <label class="checkbox-label"><input type="checkbox" name="products" value="besan"> Matar Besan</label>
+                <label class="checkbox-label"><input type="checkbox" name="products" value="sooji"> Sooji (Rava)</label>
+                <label class="checkbox-label"><input type="checkbox" name="products" value="mandia"> Mandia Powder</label>
+                <label class="checkbox-label"><input type="checkbox" name="products" value="maida"> Maida</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="qty">Expected Monthly Quantity</label>
+              <select id="qty" name="qty" class="form-control">
+                <option value="">Select quantity range</option>
+                <option>Less than 50 kg/month</option>
+                <option>50 – 200 kg/month</option>
+                <option>200 – 500 kg/month</option>
+                <option>500 kg – 1 Ton/month</option>
+                <option>More than 1 Ton/month</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="wmsg">Additional Details</label>
+              <textarea id="wmsg" name="wmsg" class="form-control" placeholder="Tell us about your business, any specific requirements..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; font-size:1.05rem;">Submit Wholesale Enquiry 🚀</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo">Vijay <span>Food Products</span></a><p>Pure from the Fields of Odisha. Wholesale supply for kirana stores, restaurants & distributors across Angul and Odisha.</p></div>
+        <div class="footer-col"><h4>Products</h4><ul><li><a href="products.html#sattu">Multigrain Sattu</a></li><li><a href="products.html#atta">Chakki Fresh Atta</a></li><li><a href="products.html#besan">Matar Besan</a></li><li><a href="products.html#sooji">Sooji (Rava)</a></li><li><a href="products.html#mandia">Mandia Powder</a></li></ul></div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="wholesale.html">Wholesale</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Contact Us</h4><div class="footer-contact-item"><span class="icon">📍</span><span>Hakimapada, Angul, Odisha – 759122</span></div><div class="footer-contact-item"><span class="icon">📞</span><a href="tel:+919999999999">+91 99999 99999</a></div><div class="footer-contact-item"><span class="icon">✉️</span><a href="mailto:info@vijayfoodproducts.com">info@vijayfoodproducts.com</a></div></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 Vijay Food Products. All rights reserved. Manufactured in Angul, Odisha.</p><p>Made with ❤️ in Odisha</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919999999999?text=Hi%2C%20I%27m%20interested%20in%20Vijay%20Food%20Products" target="_blank" rel="noopener" class="floating-wa" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm4.95 13.44c-.23.63-1.33 1.21-1.84 1.27-.47.06-1.09.08-1.74-.11-.4-.12-.91-.28-1.57-.55-2.75-1.19-4.55-3.96-4.69-4.14-.14-.18-1.1-1.46-1.1-2.79s.69-1.97.95-2.24c.23-.24.5-.3.67-.3l.48.01c.15.01.36-.06.56.43.21.5.72 1.75.78 1.88.07.13.11.28.02.45-.09.17-.14.28-.27.44-.14.16-.29.35-.42.47-.13.13-.27.27-.12.53.16.26.69 1.14 1.49 1.85.73.65 1.35.85 1.54.95.19.1.3.08.41-.05.12-.14.51-.59.65-.8.14-.21.27-.17.46-.1.18.07 1.17.55 1.37.65.2.1.33.15.38.23.05.1.05.57-.17 1.2z"/></svg></a>
+  <button id="backTop" class="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg></button>
+
+  <script src="js/main.js"></script>
+  <script>
+    function handleWsSubmit(e) {
+      e.preventDefault();
+      const data = new FormData(e.target);
+      const name = data.get('cname');
+      const business = data.get('bname');
+      const phone = data.get('wphone');
+      const city = data.get('wcity');
+      const qty = data.get('qty') || 'Not specified';
+      const products = [...document.querySelectorAll('input[name="products"]:checked')].map(c => c.value).join(', ') || 'Not specified';
+      const msg = encodeURIComponent(`Hi, I want to enquire about Vijay Food Products wholesale.\n\nBusiness: ${business}\nContact: ${name}\nPhone: ${phone}\nCity: ${city}\nProducts: ${products}\nMonthly Qty: ${qty}`);
+      window.open(`https://wa.me/919999999999?text=${msg}`, '_blank');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Sattu Benefits & Chakki Atta Guide | Vijay Food Products</title>
+  <meta name="description" content="Read our healthy living blog — Sattu benefits for students, Chakki Atta vs regular atta, and nutrition guides from Vijay Food Products, Angul, Odisha.">
+  <link rel="canonical" href="https://vijay-food-products.vercel.app/blog.html">
+  <meta property="og:title" content="Healthy Living Blog | Vijay Food Products Angul Odisha">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* BLOG PAGE */
+    .blog-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-bottom: 5rem; }
+    @media(max-width:768px) { .blog-layout { grid-template-columns: 1fr; } }
+
+    .blog-card { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition); }
+    .blog-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+    .blog-thumb { height: 240px; overflow: hidden; }
+    .blog-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+    .blog-card:hover .blog-thumb img { transform: scale(1.04); }
+    .blog-card-body { padding: 2rem; }
+    .blog-meta { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; flex-wrap: wrap; }
+    .blog-tag { font-size: 0.78rem; font-weight: 700; padding: 0.2rem 0.7rem; border-radius: 99px; background: rgba(245,158,11,0.12); color: var(--secondary); border: 1px solid rgba(245,158,11,0.25); }
+    .blog-date { font-size: 0.82rem; color: var(--text-light); }
+    .blog-card-body h2 { font-size: 1.5rem; color: var(--surface-dark); margin-bottom: 0.75rem; line-height: 1.3; }
+    .blog-card-body .excerpt { color: var(--text-light); font-size: 0.95rem; line-height: 1.7; margin-bottom: 1.5rem; }
+    .read-more { color: var(--secondary); font-weight: 600; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.9rem; }
+    .read-more:hover { color: var(--primary); gap: 0.7rem; }
+
+    /* Article views */
+    .article { background: var(--white); border-radius: var(--radius); padding: 3rem; box-shadow: var(--shadow-sm); margin-bottom: 2.5rem; }
+    @media(max-width:600px) { .article { padding: 1.75rem; } }
+    .article-header { margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 2px solid rgba(245,158,11,0.2); }
+    .article-header h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--surface-dark); margin-bottom: 1rem; }
+    .article-meta { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+    .article-body h2 { font-size: 1.4rem; color: var(--secondary); margin: 2rem 0 0.75rem; }
+    .article-body h3 { font-size: 1.15rem; color: var(--surface-dark); margin: 1.5rem 0 0.5rem; }
+    .article-body p { margin-bottom: 1rem; color: var(--text-dark); line-height: 1.8; font-size: 1rem; }
+    .article-body ul, .article-body ol { margin: 0.75rem 0 1rem 1.5rem; }
+    .article-body ul { list-style: disc; }
+    .article-body ol { list-style: decimal; }
+    .article-body li { margin-bottom: 0.5rem; color: var(--text-dark); line-height: 1.7; }
+    .article-body strong { color: var(--secondary); }
+    .article-cta { background: linear-gradient(135deg, var(--primary), #D97706); color: var(--surface-dark); padding: 1.5rem 2rem; border-radius: 0.75rem; margin: 2rem 0; }
+    .article-cta h3 { margin-bottom: 0.5rem; }
+    .article-cta p { margin-bottom: 1rem; opacity: 0.85; }
+    .article-img { width: 100%; height: 320px; object-fit: cover; border-radius: 0.75rem; margin: 1.5rem 0; box-shadow: var(--shadow-md); }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Vijay <span>Food Products</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html">Contact</a>
+        <a href="tel:+919999999999" class="btn btn-primary nav-cta">📞 Call Now</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › Blog</nav>
+        <h1>Healthy Living Blog</h1>
+        <p>Nutrition guides, recipes, and wellness tips from Vijay Food Products, Angul, Odisha.</p>
+      </div>
+    </header>
+
+    <section class="section-pad">
+      <div class="container">
+
+        <!-- Blog card teasers -->
+        <div class="blog-layout">
+          <div class="blog-card fade-in">
+            <div class="blog-thumb">
+              <img src="images/sattu.jpg" alt="Multigrain Sattu Chhatua benefits for students - Vijay Food Products" width="500" height="240" loading="lazy">
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span class="blog-tag">Nutrition</span>
+                <span class="blog-date">📅 August 2026</span>
+              </div>
+              <h2>5 Reasons Why Sattu (Chhatua) is the Perfect Drink for Students</h2>
+              <p class="excerpt">Students face long hours, early mornings, and mental fatigue every day. Discover why Vijay Multigrain Sattu is the ideal natural alternative to processed energy drinks...</p>
+              <a href="#article1" class="read-more">Read Full Article →</a>
+            </div>
+          </div>
+
+          <div class="blog-card fade-in">
+            <div class="blog-thumb">
+              <img src="images/atta.jpg" alt="Chakki Atta vs Regular Atta comparison - Vijay Food Products Angul Odisha" width="500" height="240" loading="lazy">
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta">
+                <span class="blog-tag">Quality</span>
+                <span class="blog-date">📅 July 2026</span>
+              </div>
+              <h2>Chakki Atta vs Regular Atta: Why Vijay Chakki Fresh is Different</h2>
+              <p class="excerpt">Not all wheat flour is the same. The way flour is ground determines its nutritional value, taste, and roti quality. Here is the science behind why Chakki Atta wins every time...</p>
+              <a href="#article2" class="read-more">Read Full Article →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============================= ARTICLE 1 ============================= -->
+        <article class="article fade-in" id="article1">
+          <header class="article-header">
+            <div class="article-meta">
+              <span class="blog-tag">Nutrition</span>
+              <span class="blog-date">📅 August 2026</span>
+              <span class="blog-date">⏱️ 5 min read</span>
+            </div>
+            <h1>5 Reasons Why Sattu (Chhatua) is the Perfect Drink for Students</h1>
+            <p style="color:var(--text-light); margin-top:0.5rem;">By Vijay Food Products Team · Angul, Odisha</p>
+          </header>
+
+          <div class="article-body">
+            <img src="images/sattu.jpg" class="article-img" alt="Vijay Multigrain Sattu Chhatua in glass with lemon - perfect protein drink for students" width="800" height="320" loading="lazy">
+
+            <h2>What is Sattu (Chhatua)?</h2>
+            <p>Sattu, lovingly called <strong>Chhatua</strong> (ଛତୁଆ) in Odisha, is a powerhouse flour made by roasting a blend of grains — primarily chickpeas (chana), barley, wheat, and millet — then grinding them into a fine, smooth powder. It is one of India's oldest and most nutritionally complete foods, consumed in various forms across Bihar, Odisha, Uttar Pradesh, and Rajasthan for centuries.</p>
+            <p>Unlike modern protein powders loaded with artificial flavours and synthetic additives, <strong>Vijay Multigrain Sattu</strong> from Angul, Odisha is completely natural — straight from the mill to your glass.</p>
+
+            <h2>Nutritional Value of Multigrain Sattu</h2>
+            <p>A single glass of Sattu drink (using ~3 tablespoons of Sattu) provides approximately:</p>
+            <ul>
+              <li><strong>Protein:</strong> 20–22g — Comparable to commercial protein supplements</li>
+              <li><strong>Dietary Fiber:</strong> 4–5g — Promotes gut health and satiety</li>
+              <li><strong>Calcium:</strong> 10–12% of daily requirement — Supports bone health</li>
+              <li><strong>Iron:</strong> 8–10% of daily requirement — Boosts blood health & focus</li>
+              <li><strong>Complex Carbohydrates:</strong> Steady energy without sugar spikes</li>
+            </ul>
+
+            <h2>5 Reasons Students Should Drink Sattu Every Day</h2>
+
+            <h3>1. Instant Energy Without the Crash ⚡</h3>
+            <p>Students often reach for sugary energy drinks or coffee for a quick boost. These cause energy spikes followed by painful crashes. Sattu, with its low glycemic index and complex carbohydrates, delivers a <strong>steady, sustained release of energy</strong> — keeping you alert through long lectures and study sessions without the afternoon slump.</p>
+
+            <h3>2. High Protein for Brain and Body 💪</h3>
+            <p>Protein isn't just for bodybuilders. Your brain uses amino acids (the building blocks of protein) to manufacture neurotransmitters like serotonin and dopamine — chemicals directly linked to focus, memory, and mood. A morning glass of Vijay Sattu gives students the protein foundation needed for peak mental performance.</p>
+
+            <h3>3. Ready in Under 60 Seconds 🕐</h3>
+            <p>For students with early morning classes, hostel kitchens, or no time to cook — Sattu is the ultimate convenience food. Just mix 2–3 tablespoons of Vijay Sattu in water or milk, add lemon and salt, stir, and you have a complete nutritional drink. No cooking, no gas, no mess.</p>
+
+            <h3>4. Natural Body Cooling in Summers 🌿</h3>
+            <p>Exams in May–June coincide with Odisha's peak summer heat. Sattu has natural cooling properties that help lower body temperature and prevent heat exhaustion. It is the original Indian summer drink — far more effective and natural than any packaged sports drink.</p>
+
+            <h3>5. Budget-Friendly Nutrition 💰</h3>
+            <p>Vijay Multigrain Sattu costs a fraction of commercially marketed protein powders, yet delivers comparable — often superior — nutrition. For students on tight budgets who want to eat healthy without breaking the bank, Sattu is the undisputed champion of value nutrition.</p>
+
+            <h2>How to Make Sattu Drink (Simple Recipe)</h2>
+            <ol>
+              <li>Take a tall glass of cold water or chilled buttermilk (250 ml).</li>
+              <li>Add 2–3 heaped tablespoons of Vijay Multigrain Sattu.</li>
+              <li>Add the juice of half a lemon.</li>
+              <li>Add a pinch of black salt and a pinch of roasted cumin powder.</li>
+              <li>Stir vigorously or use a cocktail shaker for a smooth drink.</li>
+              <li>For the sweet version: Use cold milk + sugar + cardamom instead.</li>
+              <li>Serve chilled and enjoy!</li>
+            </ol>
+
+            <div class="article-cta">
+              <h3>Try Vijay Multigrain Sattu Today!</h3>
+              <p>Available in 500g, 1kg, and 5kg packs. Wholesale supply also available for hostels, mess, and canteens.</p>
+              <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20order%20Vijay%20Sattu%20for%20students" target="_blank" rel="noopener" class="btn btn-dark">Order via WhatsApp</a>
+            </div>
+
+            <h2>Conclusion</h2>
+            <p>Sattu (Chhatua) is not a new trend — it is India's original superfood that has powered farmers, students, and warriors for thousands of years. In our modern world of processed, packaged nutrition, Vijay Multigrain Sattu from Angul, Odisha brings back the wisdom of traditional nutrition in the most convenient form possible.</p>
+            <p>Make it a daily habit. Your focus, energy, and health will thank you.</p>
+          </div>
+        </article>
+
+        <!-- ============================= ARTICLE 2 ============================= -->
+        <article class="article fade-in" id="article2">
+          <header class="article-header">
+            <div class="article-meta">
+              <span class="blog-tag">Quality Guide</span>
+              <span class="blog-date">📅 July 2026</span>
+              <span class="blog-date">⏱️ 4 min read</span>
+            </div>
+            <h1>Chakki Atta vs Regular Atta: Why Vijay Chakki Fresh Atta is Different</h1>
+            <p style="color:var(--text-light); margin-top:0.5rem;">By Vijay Food Products Team · Angul, Odisha</p>
+          </header>
+
+          <div class="article-body">
+            <img src="images/atta.jpg" class="article-img" alt="Vijay Chakki Fresh Whole Wheat Atta with freshly made soft rotis" width="800" height="320" loading="lazy">
+
+            <h2>What is the Difference Between Chakki Atta and Regular Atta?</h2>
+            <p>Walk into any grocery store and you'll see dozens of wheat flour brands. But here's what most people don't realise: the way flour is ground makes an enormous difference to its nutrition, taste, and how your rotis turn out.</p>
+
+            <h3>Regular Atta (Roller Mill Processed)</h3>
+            <p>Most commercial "atta" is processed using high-speed roller mills. The grain is subjected to intense heat and pressure, which <strong>strips away the bran (the outer husk) and wheat germ</strong> — the very parts that contain most of the fibre, vitamins, and minerals. The result is a lighter, whiter flour that produces uniform rotis but is significantly less nutritious.</p>
+            <p>Many commercial brands then add back synthetic vitamins (called "fortification") to compensate for the nutrients lost during industrial milling.</p>
+
+            <h3>Vijay Chakki Fresh Atta (Stone-Ground)</h3>
+            <p>Our <strong>Vijay Chakki Fresh Atta</strong> is ground using traditional stone chakki (millstones) at slow speeds and low temperatures. This ancient method:</p>
+            <ul>
+              <li>Keeps the grain's <strong>bran and germ intact</strong></li>
+              <li>Preserves natural wheat germ oils, which enhance flavour</li>
+              <li>Retains B-vitamins (B1, B2, B3, B6), iron, zinc, and magnesium</li>
+              <li>Results in a slightly coarser, more natural texture</li>
+              <li>Creates dough that is easier to knead and work with</li>
+            </ul>
+
+            <h2>Why Does It Matter for Your Health?</h2>
+            <p>The bran and germ that Vijay Chakki Fresh Atta retains are packed with <strong>dietary fibre</strong> — the single most important factor for digestive health. Families that switch from roller-mill atta to Vijay Chakki Fresh Atta often notice improved digestion, better blood sugar regulation, and higher satiety after meals.</p>
+            <p>This is particularly important for diabetics and those managing weight, as the higher fibre content slows glucose absorption, preventing blood sugar spikes.</p>
+
+            <h2>The Taste Difference You'll Feel</h2>
+            <p>Rotis made with Vijay Chakki Fresh Atta have a naturally <strong>nutty, earthy sweetness</strong> from the preserved wheat germ oils. They puff up beautifully on the tawa, stay soft for hours, and have a satisfying, hearty flavour that mass-produced atta simply cannot replicate.</p>
+            <p>Thousands of families across Odisha have made the switch and say they'll never go back.</p>
+
+            <div class="article-cta">
+              <h3>Experience the Chakki Difference</h3>
+              <p>Try Vijay Chakki Fresh Atta in 1kg, 5kg, or 10kg packs. Wholesale orders available for restaurants and caterers.</p>
+              <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20order%20Vijay%20Chakki%20Fresh%20Atta" target="_blank" rel="noopener" class="btn btn-dark">Order via WhatsApp</a>
+            </div>
+
+            <h2>Conclusion: The Choice is Clear</h2>
+            <p>When it comes to choosing the flour that feeds your family every day, the milling method matters as much as the wheat variety. Vijay Chakki Fresh Atta, ground at our Angul mill from locally sourced wheat, offers nutrition, taste, and freshness that no roller-mill processed atta can match.</p>
+            <p>Make the natural choice. Make the Vijay choice.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo">Vijay <span>Food Products</span></a><p>Pure from the Fields of Odisha. Proudly manufactured in Hakimapada, Angul, Odisha since 1994.</p></div>
+        <div class="footer-col"><h4>Products</h4><ul><li><a href="products.html#sattu">Multigrain Sattu</a></li><li><a href="products.html#atta">Chakki Fresh Atta</a></li><li><a href="products.html#besan">Matar Besan</a></li><li><a href="products.html#sooji">Sooji (Rava)</a></li><li><a href="products.html#mandia">Mandia Powder</a></li></ul></div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="wholesale.html">Wholesale</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Contact Us</h4><div class="footer-contact-item"><span class="icon">📍</span><span>Hakimapada, Angul, Odisha – 759122</span></div><div class="footer-contact-item"><span class="icon">📞</span><a href="tel:+919999999999">+91 99999 99999</a></div><div class="footer-contact-item"><span class="icon">✉️</span><a href="mailto:info@vijayfoodproducts.com">info@vijayfoodproducts.com</a></div></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 Vijay Food Products. All rights reserved. Manufactured in Angul, Odisha.</p><p>Made with ❤️ in Odisha</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919999999999?text=Hi%2C%20I%27m%20interested%20in%20Vijay%20Food%20Products" target="_blank" rel="noopener" class="floating-wa" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm4.95 13.44c-.23.63-1.33 1.21-1.84 1.27-.47.06-1.09.08-1.74-.11-.4-.12-.91-.28-1.57-.55-2.75-1.19-4.55-3.96-4.69-4.14-.14-.18-1.1-1.46-1.1-2.79s.69-1.97.95-2.24c.23-.24.5-.3.67-.3l.48.01c.15.01.36-.06.56.43.21.5.72 1.75.78 1.88.07.13.11.28.02.45-.09.17-.14.28-.27.44-.14.16-.29.35-.42.47-.13.13-.27.27-.12.53.16.26.69 1.14 1.49 1.85.73.65 1.35.85 1.54.95.19.1.3.08.41-.05.12-.14.51-.59.65-.8.14-.21.27-.17.46-.1.18.07 1.17.55 1.37.65.2.1.33.15.38.23.05.1.05.57-.17 1.2z"/></svg></a>
+  <button id="backTop" class="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg></button>
+  <script src="js/main.js"></script>
+</body>
+</html>

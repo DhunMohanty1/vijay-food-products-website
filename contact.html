@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Vijay Food Products | Hakimapada, Angul, Odisha</title>
+  <meta name="description" content="Contact Vijay Food Products — Address: Hakimapada, Angul, Odisha 759122. Call +91 99999 99999 for retail, wholesale, and general enquiries. WhatsApp also available.">
+  <link rel="canonical" href="https://vijay-food-products.vercel.app/contact.html">
+  <meta property="og:title" content="Contact Vijay Food Products | Angul Odisha">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* CONTACT PAGE */
+    .contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+    @media(max-width:900px) { .contact-layout { grid-template-columns: 1fr; } }
+
+    .info-panel { background: var(--surface-dark); color: var(--white); padding: 2.5rem; border-radius: var(--radius); }
+    .info-panel h2 { color: var(--primary); margin-bottom: 2rem; font-size: 1.75rem; }
+    .info-item { display: flex; gap: 1rem; margin-bottom: 1.75rem; padding-bottom: 1.75rem; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .info-item:last-of-type { border-bottom: none; }
+    .info-icon { width: 44px; height: 44px; border-radius: 50%; background: rgba(245,158,11,0.12); border: 1px solid rgba(245,158,11,0.25); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0; }
+    .info-text h4 { color: var(--primary); font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.05em; font-family: var(--font-body); font-weight: 700; margin-bottom: 0.35rem; }
+    .info-text a, .info-text p { color: rgba(255,255,255,0.85); font-size: 0.97rem; }
+    .info-text a:hover { color: var(--primary); }
+
+    .phone-big { font-family: var(--font-display); font-size: 1.5rem; color: var(--primary) !important; display: block; margin-bottom: 0.25rem; }
+
+    .map-box { margin-top: 2rem; border-radius: 0.75rem; overflow: hidden; height: 220px; border: 2px solid rgba(245,158,11,0.2); }
+    .map-box iframe { width: 100%; height: 100%; border: none; display: block; }
+
+    .hours-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-top: 0.5rem; }
+    .hours-row { display: flex; justify-content: space-between; font-size: 0.9rem; }
+    .hours-row span:first-child { color: rgba(255,255,255,0.65); }
+    .hours-row span:last-child { color: var(--primary); font-weight: 600; }
+
+    .quick-contact { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.5rem; }
+    .qc-btn { display: flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.75rem; border-radius: 0.5rem; font-weight: 600; font-size: 0.9rem; min-height: 44px; transition: var(--transition); }
+    .qc-btn-call { background: var(--primary); color: var(--surface-dark); }
+    .qc-btn-call:hover { background: var(--secondary); color: var(--white); }
+    .qc-btn-wa { background: #25D366; color: var(--white); }
+    .qc-btn-wa:hover { background: #20b558; }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Vijay <span>Food Products</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="tel:+919999999999" class="btn btn-primary nav-cta">📞 Call Now</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › Contact</nav>
+        <h1>Get in Touch</h1>
+        <p>We'd love to hear from you — for retail orders, wholesale enquiries, or any questions about our products.</p>
+      </div>
+    </header>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- Info Panel -->
+          <div class="info-panel fade-in-left">
+            <h2>Contact Information</h2>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">📍</div>
+              <div class="info-text">
+                <h4>Our Address</h4>
+                <p><strong>Vijay Food Products</strong><br>Hakimapada, Angul,<br>Odisha – 759122, India</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">📞</div>
+              <div class="info-text">
+                <h4>Phone Number</h4>
+                <a href="tel:+919999999999" class="phone-big">+91 99999 99999</a>
+                <p style="font-size:0.85rem; color:rgba(255,255,255,0.55);">Call or WhatsApp</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">✉️</div>
+              <div class="info-text">
+                <h4>Email Address</h4>
+                <a href="mailto:info@vijayfoodproducts.com">info@vijayfoodproducts.com</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">🕐</div>
+              <div class="info-text">
+                <h4>Business Hours</h4>
+                <div class="hours-grid">
+                  <div class="hours-row"><span>Monday – Friday</span><span>9am – 6pm</span></div>
+                  <div class="hours-row"><span>Saturday</span><span>9am – 4pm</span></div>
+                  <div class="hours-row"><span>Sunday</span><span>Closed</span></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick contact buttons -->
+            <div class="quick-contact">
+              <a href="tel:+919999999999" class="qc-btn qc-btn-call">📞 Call Now</a>
+              <a href="https://wa.me/919999999999?text=Hi%2C%20I%27m%20interested%20in%20Vijay%20Food%20Products" target="_blank" rel="noopener" class="qc-btn qc-btn-wa">💬 WhatsApp</a>
+            </div>
+
+            <!-- Google Maps embed -->
+            <div class="map-box">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14968.082372152345!2d85.0763073!3d20.8450811!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1e61800000001%3A0x1234567891011!2sAngul%2C%20Odisha!5e0!3m2!1sen!2sin!4v1723888000000!5m2!1sen!2sin"
+                title="Vijay Food Products location map — Hakimapada, Angul, Odisha"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="fade-in-right">
+            <form class="form-card" onsubmit="handleContactSubmit(event)" novalidate>
+              <h2 class="form-title">Send Us a Message</h2>
+
+              <div class="form-group">
+                <label for="fname">Full Name *</label>
+                <input type="text" id="fname" name="fname" class="form-control" placeholder="Your full name" required autocomplete="name">
+              </div>
+
+              <div class="form-group">
+                <label for="fphone">Phone Number *</label>
+                <input type="tel" id="fphone" name="fphone" class="form-control" placeholder="+91 XXXXX XXXXX" required autocomplete="tel" pattern="[0-9+\-\s]{10,15}">
+              </div>
+
+              <div class="form-group">
+                <label for="femail">Email Address</label>
+                <input type="email" id="femail" name="femail" class="form-control" placeholder="your@email.com" autocomplete="email">
+              </div>
+
+              <div class="form-group">
+                <label for="ftype">Inquiry Type *</label>
+                <select id="ftype" name="ftype" class="form-control" required>
+                  <option value="">Select inquiry type</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="retail">Retail / Home Order</option>
+                  <option value="wholesale">Wholesale / Bulk Order</option>
+                  <option value="quality">Product Quality</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="fmsg">Message *</label>
+                <textarea id="fmsg" name="fmsg" class="form-control" placeholder="Tell us what you need — product, quantity, delivery location..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%; font-size:1.05rem;">Send Message 📤</button>
+              <p style="text-align:center; margin-top:1rem; font-size:0.85rem; color:var(--text-light);">We typically respond within 2–4 business hours.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Info Banner -->
+    <section style="background: var(--surface-dark); padding: 3rem 0;">
+      <div class="container">
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 2rem; text-align: center;">
+          <div>
+            <div style="font-size:2rem; margin-bottom:0.75rem;">🏭</div>
+            <h3 style="color:var(--primary); margin-bottom:0.35rem;">Visit Our Mill</h3>
+            <p style="color:rgba(255,255,255,0.7); font-size:0.9rem;">Hakimapada, Angul, Odisha<br>Mon–Sat: 9am–4pm</p>
+          </div>
+          <div>
+            <div style="font-size:2rem; margin-bottom:0.75rem;">📦</div>
+            <h3 style="color:var(--primary); margin-bottom:0.35rem;">Home Delivery</h3>
+            <p style="color:rgba(255,255,255,0.7); font-size:0.9rem;">Available across Angul district<br>Minimum order applies</p>
+          </div>
+          <div>
+            <div style="font-size:2rem; margin-bottom:0.75rem;">🤝</div>
+            <h3 style="color:var(--primary); margin-bottom:0.35rem;">Wholesale Enquiry</h3>
+            <p style="color:rgba(255,255,255,0.7); font-size:0.9rem;">For bulk orders &amp; partnerships<br><a href="wholesale.html" style="color:var(--primary);">View Wholesale Page →</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo">Vijay <span>Food Products</span></a><p>Pure from the Fields of Odisha. Proudly manufactured in Hakimapada, Angul, Odisha since 1994.</p></div>
+        <div class="footer-col"><h4>Products</h4><ul><li><a href="products.html#sattu">Multigrain Sattu</a></li><li><a href="products.html#atta">Chakki Fresh Atta</a></li><li><a href="products.html#besan">Matar Besan</a></li><li><a href="products.html#sooji">Sooji (Rava)</a></li><li><a href="products.html#mandia">Mandia Powder</a></li></ul></div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="wholesale.html">Wholesale</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Contact Us</h4><div class="footer-contact-item"><span class="icon">📍</span><span>Hakimapada, Angul, Odisha – 759122</span></div><div class="footer-contact-item"><span class="icon">📞</span><a href="tel:+919999999999">+91 99999 99999</a></div><div class="footer-contact-item"><span class="icon">✉️</span><a href="mailto:info@vijayfoodproducts.com">info@vijayfoodproducts.com</a></div></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 Vijay Food Products. All rights reserved. Manufactured in Angul, Odisha.</p><p>Made with ❤️ in Odisha</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919999999999?text=Hi%2C%20I%27m%20interested%20in%20Vijay%20Food%20Products" target="_blank" rel="noopener" class="floating-wa" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm4.95 13.44c-.23.63-1.33 1.21-1.84 1.27-.47.06-1.09.08-1.74-.11-.4-.12-.91-.28-1.57-.55-2.75-1.19-4.55-3.96-4.69-4.14-.14-.18-1.1-1.46-1.1-2.79s.69-1.97.95-2.24c.23-.24.5-.3.67-.3l.48.01c.15.01.36-.06.56.43.21.5.72 1.75.78 1.88.07.13.11.28.02.45-.09.17-.14.28-.27.44-.14.16-.29.35-.42.47-.13.13-.27.27-.12.53.16.26.69 1.14 1.49 1.85.73.65 1.35.85 1.54.95.19.1.3.08.41-.05.12-.14.51-.59.65-.8.14-.21.27-.17.46-.1.18.07 1.17.55 1.37.65.2.1.33.15.38.23.05.1.05.57-.17 1.2z"/></svg></a>
+  <button id="backTop" class="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg></button>
+
+  <script src="js/main.js"></script>
+  <script>
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const data = new FormData(e.target);
+      const name = data.get('fname');
+      const phone = data.get('fphone');
+      const type = data.get('ftype');
+      const msg = data.get('fmsg');
+      const wa = encodeURIComponent(`Hi, I sent a message from your website.\n\nName: ${name}\nPhone: ${phone}\nType: ${type}\nMessage: ${msg}`);
+      window.open(`https://wa.me/919999999999?text=${wa}`, '_blank');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Products | Vijay Food Products | Atta, Sattu, Besan, Sooji | Angul, Odisha</title>
+  <meta name="description" content="Shop Vijay Food Products range — Multigrain Sattu (Chhatua), Chakki Fresh Atta, Matar Besan, Sooji, Mandia Powder (Ragi) & Maida. Pure, natural, chemical-free flour from Angul, Odisha.">
+  <link rel="canonical" href="https://vijay-food-products.vercel.app/products.html">
+  <meta property="og:title" content="Our Products | Vijay Food Products | Angul, Odisha">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* PRODUCTS PAGE */
+    .prods-intro { max-width: 800px; margin: 0 auto 3.5rem; text-align: center; }
+    .prods-intro p { color: var(--text-light); font-size: 1.05rem; line-height: 1.8; }
+
+    .prod-full-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; margin-bottom: 5rem; }
+    @media(max-width:1024px) { .prod-full-grid { grid-template-columns: repeat(2,1fr); } }
+    @media(max-width:600px)  { .prod-full-grid { grid-template-columns: 1fr; } }
+
+    .pf-card { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition); }
+    .pf-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+    .pf-img { height: 240px; overflow: hidden; position: relative; }
+    .pf-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+    .pf-card:hover .pf-img img { transform: scale(1.07); }
+    .pf-img .pf-nutrient { position: absolute; top: 0.9rem; right: 0.9rem; background: rgba(28,10,0,0.85); color: var(--primary); font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.75rem; border-radius: 99px; border: 1px solid rgba(245,158,11,0.3); }
+    .pf-body { padding: 1.6rem; }
+    .pf-body h2 { font-size: 1.5rem; color: var(--surface-dark); margin-bottom: 0.25rem; }
+    .pf-body h2 small { display: block; font-size: 0.85rem; font-family: var(--font-body); font-weight: 400; color: var(--text-light); font-style: italic; margin-top: 0.1rem; }
+    .pf-weights { display: flex; gap: 0.5rem; margin: 0.75rem 0 1rem; flex-wrap: wrap; }
+    .pf-weight-pill { font-size: 0.8rem; font-weight: 600; padding: 0.25rem 0.65rem; border: 1.5px solid var(--primary); border-radius: 99px; color: var(--secondary); }
+    .pf-list { margin-bottom: 1.25rem; }
+    .pf-list li { font-size: 0.9rem; color: var(--text-dark); padding: 0.3rem 0; display: flex; gap: 0.5rem; align-items: flex-start; }
+    .pf-list li::before { content: '✓'; color: var(--primary); font-weight: 700; flex-shrink: 0; margin-top: 0.05rem; }
+    .pf-actions { display: flex; gap: 0.75rem; }
+    .pf-actions .btn { flex: 1; font-size: 0.88rem; padding: 0.6rem 0.9rem; }
+
+    /* Accordion / detail sections */
+    .detail-section { margin-bottom: 2rem; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm); }
+    .detail-header { background: var(--surface-dark); color: var(--white); padding: 1.25rem 1.75rem; cursor: pointer; display: flex; align-items: center; justify-content: space-between; font-family: var(--font-display); font-size: 1.3rem; }
+    .detail-header .prod-tag { color: var(--primary); margin-right: 0.5rem; }
+    .detail-header .arrow { transition: transform 0.3s; color: var(--primary); font-size: 1.1rem; }
+    .detail-header.open .arrow { transform: rotate(180deg); }
+    .detail-body { background: var(--white); padding: 0; max-height: 0; overflow: hidden; transition: max-height 0.45s ease, padding 0.3s ease; }
+    .detail-body.open { max-height: 2000px; padding: 2rem 1.75rem; }
+    .detail-body h3 { color: var(--secondary); font-size: 1.15rem; margin: 1.5rem 0 0.5rem; }
+    .detail-body h3:first-child { margin-top: 0; }
+    .detail-body p, .detail-body li { color: var(--text-dark); font-size: 0.97rem; line-height: 1.75; margin-bottom: 0.5rem; }
+    .detail-body ol, .detail-body ul { margin-left: 1.4rem; margin-bottom: 1rem; }
+    .detail-body ul { list-style: disc; }
+    .detail-body ol { list-style: decimal; }
+    .nutrient-pills { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
+    .n-pill { background: rgba(245,158,11,0.1); border: 1.5px solid rgba(245,158,11,0.3); color: var(--secondary); padding: 0.35rem 0.9rem; border-radius: 99px; font-size: 0.85rem; font-weight: 600; }
+    .for-pills { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
+    .for-pill { background: rgba(22,101,52,0.08); border: 1.5px solid rgba(22,101,52,0.2); color: var(--accent-green); padding: 0.35rem 0.9rem; border-radius: 99px; font-size: 0.85rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Vijay <span>Food Products</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="wholesale.html">Wholesale</a>
+        <a href="contact.html">Contact</a>
+        <a href="tel:+919999999999" class="btn btn-primary nav-cta">📞 Call Now</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › Products</nav>
+        <h1>Our Pure Range of Products</h1>
+        <p>Manufactured with care at our flour mill in Hakimapada, Angul, Odisha — every grain cleaned, ground fresh, and packed naturally. Chemical-free food for healthy families.</p>
+      </div>
+    </header>
+
+    <section class="section-pad" id="products-list">
+      <div class="container">
+        <div class="prods-intro fade-in">
+          <p>At Vijay Food Products, we source the finest grains from local Odia farmers and process them at our state-of-the-art mill in Angul. Our products contain <strong>zero artificial additives, preservatives, or chemicals</strong>. From Multigrain Sattu (Chhatua) to Chakki Fresh Atta, every product carries the goodness of pure, natural, traditional grinding.</p>
+        </div>
+
+        <div class="prod-full-grid">
+          <!-- Sattu -->
+          <article class="pf-card fade-in" id="sattu">
+            <div class="pf-img">
+              <img src="images/sattu.jpg" alt="Vijay Multigrain Sattu Chhatua from Angul Odisha - rich in protein fiber calcium" width="400" height="240" loading="lazy">
+              <span class="pf-nutrient">Rich in Protein</span>
+            </div>
+            <div class="pf-body">
+              <h2>Multigrain Sattu <small>Chhatua / ଛତୁଆ</small></h2>
+              <div class="pf-weights">
+                <span class="pf-weight-pill">500g</span>
+                <span class="pf-weight-pill">1 kg</span>
+                <span class="pf-weight-pill">5 kg</span>
+              </div>
+              <ul class="pf-list">
+                <li>Instant natural energy boost for students & athletes</li>
+                <li>High protein & dietary fiber for sustained fullness</li>
+                <li>Cooling effect — perfect summer drink</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20enquire%20about%20Vijay%20Multigrain%20Sattu" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 Enquire</a>
+                <button class="btn btn-outline-amber" onclick="toggleDetail('d-sattu')">Learn More ↓</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Atta -->
+          <article class="pf-card fade-in" id="atta">
+            <div class="pf-img">
+              <img src="images/atta.jpg" alt="Vijay Chakki Fresh Whole Wheat Atta 100% atta no maida Angul Odisha" width="400" height="240" loading="lazy">
+              <span class="pf-nutrient">100% Atta</span>
+            </div>
+            <div class="pf-body">
+              <h2>Chakki Fresh Atta <small>Whole Wheat / ଆଟା</small></h2>
+              <div class="pf-weights">
+                <span class="pf-weight-pill">1 kg</span>
+                <span class="pf-weight-pill">5 kg</span>
+                <span class="pf-weight-pill">10 kg</span>
+              </div>
+              <ul class="pf-list">
+                <li>Stone-ground to retain natural bran & nutrients</li>
+                <li>Softer rotis that stay soft for hours</li>
+                <li>Zero Maida — pure whole wheat guarantee</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20enquire%20about%20Vijay%20Chakki%20Atta" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 Enquire</a>
+                <button class="btn btn-outline-amber" onclick="toggleDetail('d-atta')">Learn More ↓</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Besan -->
+          <article class="pf-card fade-in" id="besan">
+            <div class="pf-img">
+              <img src="images/besan.jpg" alt="Vijay Matar Besan gram flour for pakodas chillas sweets from Angul Odisha" width="400" height="240" loading="lazy">
+              <span class="pf-nutrient">Rich in Protein</span>
+            </div>
+            <div class="pf-body">
+              <h2>Matar Besan <small>Gram Flour / ବେସନ</small></h2>
+              <div class="pf-weights">
+                <span class="pf-weight-pill">500g</span>
+                <span class="pf-weight-pill">1 kg</span>
+              </div>
+              <ul class="pf-list">
+                <li>Made from the finest quality matar (peas/gram)</li>
+                <li>Perfect consistency for crispy frying</li>
+                <li>Great binding agent for all Indian sweets</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20enquire%20about%20Vijay%20Matar%20Besan" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 Enquire</a>
+                <button class="btn btn-outline-amber" onclick="toggleDetail('d-besan')">Learn More ↓</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sooji -->
+          <article class="pf-card fade-in" id="sooji">
+            <div class="pf-img">
+              <img src="images/sooji.jpg" alt="Vijay Sooji Rava Semolina for upma halwa healthy breakfast from Angul Odisha" width="400" height="240" loading="lazy">
+              <span class="pf-nutrient">Energy Boosting</span>
+            </div>
+            <div class="pf-body">
+              <h2>Sooji <small>Rava / Semolina / ସୁଜି</small></h2>
+              <div class="pf-weights">
+                <span class="pf-weight-pill">500g</span>
+                <span class="pf-weight-pill">1 kg</span>
+              </div>
+              <ul class="pf-list">
+                <li>Uniform fine granule size for even cooking</li>
+                <li>Excellent for Upma, Halwa, Idli & Dhokla</li>
+                <li>Rich in complex carbohydrates for sustained energy</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20enquire%20about%20Vijay%20Sooji" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 Enquire</a>
+                <button class="btn btn-outline-amber" onclick="toggleDetail('d-sooji')">Learn More ↓</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mandia -->
+          <article class="pf-card fade-in" id="mandia">
+            <div class="pf-img">
+              <img src="images/mandia.jpg" alt="Vijay Mandia Powder Ragi Flour rich in iron calcium protein from Angul Odisha" width="400" height="240" loading="lazy">
+              <span class="pf-nutrient">Rich in Calcium</span>
+            </div>
+            <div class="pf-body">
+              <h2>Mandia Powder <small>Ragi Flour / ମାଣ୍ଡିଆ</small></h2>
+              <div class="pf-weights">
+                <span class="pf-weight-pill">500g</span>
+                <span class="pf-weight-pill">1 kg</span>
+              </div>
+              <ul class="pf-list">
+                <li>Exceptional source of natural Iron & Calcium</li>
+                <li>Gluten-free ancient grain — safe for all</li>
+                <li>Aids weight management & bone health</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20enquire%20about%20Vijay%20Mandia%20Powder" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 Enquire</a>
+                <button class="btn btn-outline-amber" onclick="toggleDetail('d-mandia')">Learn More ↓</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Maida -->
+          <article class="pf-card fade-in" id="maida">
+            <div class="pf-img" style="background:linear-gradient(135deg,#f3f4f6,#e5e7eb);display:flex;align-items:center;justify-content:center;height:240px;">
+              <span style="font-size:5rem;" aria-hidden="true">🥖</span>
+            </div>
+            <div class="pf-body">
+              <h2>Maida <small>Refined Wheat Flour / ମଇଦା</small></h2>
+              <div class="pf-weights">
+                <span class="pf-weight-pill">500g</span>
+                <span class="pf-weight-pill">1 kg</span>
+                <span class="pf-weight-pill">5 kg</span>
+              </div>
+              <ul class="pf-list">
+                <li>Finely milled, bright white refined flour</li>
+                <li>Ideal for baking, noodles, puris & pastries</li>
+                <li>Consistent texture for professional results</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20enquire%20about%20Vijay%20Maida" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 Enquire</a>
+                <button class="btn btn-outline-amber" onclick="toggleDetail('d-maida')">Learn More ↓</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- ====== DETAILED ACCORDION DESCRIPTIONS ====== -->
+        <h2 class="section-title text-center fade-in" style="margin-bottom:2rem;">Detailed Product Information</h2>
+
+        <!-- Sattu Detail -->
+        <div class="detail-section fade-in" id="d-sattu">
+          <div class="detail-header open" onclick="toggleDetail('d-sattu')">
+            <span><span class="prod-tag">🥤</span> Multigrain Sattu (Chhatua) — Complete Guide</span>
+            <span class="arrow">▼</span>
+          </div>
+          <div class="detail-body open">
+            <h3>What is Multigrain Sattu?</h3>
+            <p>Sattu, called <em>Chhatua</em> (ଛତୁଆ) in Odia, is a time-honoured Indian superfood made by slow-roasting a blend of grains and legumes — including chickpeas, barley, wheat, and maize — then grinding them into a fine flour. Our <strong>Vijay Multigrain Sattu</strong> is crafted at our Angul mill using the finest locally sourced grains, without any additives or preservatives.</p>
+
+            <h3>Nutritional Highlights</h3>
+            <div class="nutrient-pills">
+              <span class="n-pill">💪 High Protein</span>
+              <span class="n-pill">🌿 Rich Dietary Fiber</span>
+              <span class="n-pill">🦴 Calcium</span>
+              <span class="n-pill">🩸 Iron</span>
+              <span class="n-pill">⚡ Complex Carbohydrates</span>
+              <span class="n-pill">🧠 B-Vitamins</span>
+            </div>
+            <p>Sattu has a low glycemic index, meaning it provides <strong>slow, sustained energy</strong> release — keeping you full and focused for hours without the crash associated with sugar-based drinks.</p>
+
+            <h3>Perfect For</h3>
+            <div class="for-pills">
+              <span class="for-pill">📚 Students</span>
+              <span class="for-pill">🏋️ Athletes & Gym-Goers</span>
+              <span class="for-pill">💼 Working Professionals</span>
+              <span class="for-pill">👴 Elderly & Senior Citizens</span>
+              <span class="for-pill">🤰 Pregnant Women</span>
+            </div>
+
+            <h3>How to Make Sattu Drink (Traditional Recipe)</h3>
+            <ol>
+              <li>Take a glass of cold water (250ml) or chilled buttermilk.</li>
+              <li>Add 2–3 heaped tablespoons of Vijay Multigrain Sattu.</li>
+              <li>Add a squeeze of fresh lemon, a pinch of black salt, and roasted cumin powder.</li>
+              <li>Stir vigorously or shake well to avoid lumps.</li>
+              <li>Optionally garnish with chopped coriander and green chilli.</li>
+              <li>Enjoy your instant, refreshing, natural energy drink!</li>
+            </ol>
+            <p><strong>Sweet Version:</strong> Mix Sattu with cold milk, sugar, and a pinch of cardamom for a delicious sweet sattu shake.</p>
+          </div>
+        </div>
+
+        <!-- Atta Detail -->
+        <div class="detail-section fade-in" id="d-atta">
+          <div class="detail-header" onclick="toggleDetail('d-atta')">
+            <span><span class="prod-tag">🌾</span> Chakki Fresh Atta — Complete Guide</span>
+            <span class="arrow">▼</span>
+          </div>
+          <div class="detail-body">
+            <h3>What Makes Chakki Atta Different?</h3>
+            <p>Unlike roller-mill processed flour, our <strong>Vijay Chakki Fresh Atta</strong> is ground using traditional stone chakki (grinding stones). This slow-grinding method keeps temperatures low, preserving the natural wheat germ oils, bran fibres, and nutrients that are typically lost in industrial processing.</p>
+            <h3>Key Benefits</h3>
+            <ul>
+              <li>Retains all natural bran and wheat germ</li>
+              <li>Higher fibre content aids digestion</li>
+              <li>Rich in B-vitamins, iron, and zinc</li>
+              <li>Soft, pliable dough that's easy to work with</li>
+              <li>Rotis stay soft even in the lunch box</li>
+            </ul>
+            <h3>How to Use</h3>
+            <p>Use for rotis, chapatis, parathas, pooris, and whole wheat bread. The dough absorbs water well — add lukewarm water gradually and knead for 5–7 minutes for the best rotis.</p>
+          </div>
+        </div>
+
+        <!-- Besan Detail -->
+        <div class="detail-section fade-in" id="d-besan">
+          <div class="detail-header" onclick="toggleDetail('d-besan')">
+            <span><span class="prod-tag">🥣</span> Matar Besan — Complete Guide</span>
+            <span class="arrow">▼</span>
+          </div>
+          <div class="detail-body">
+            <h3>About Matar Besan</h3>
+            <p>Vijay Matar Besan is made from the finest quality peas/gram, finely milled for a smooth, lump-free consistency. It has a naturally rich, nutty aroma that enhances the flavour of every dish.</p>
+            <h3>Popular Uses</h3>
+            <ul>
+              <li>Crispy pakodas and bhajias</li>
+              <li>Protein-rich chillas (pancakes)</li>
+              <li>Kadhi, Pithi, and besan halwa</li>
+              <li>Ladoos and festival sweets</li>
+              <li>Batter for vegetable frying</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Sooji Detail -->
+        <div class="detail-section fade-in" id="d-sooji">
+          <div class="detail-header" onclick="toggleDetail('d-sooji')">
+            <span><span class="prod-tag">🍚</span> Sooji (Rava) — Complete Guide</span>
+            <span class="arrow">▼</span>
+          </div>
+          <div class="detail-body">
+            <h3>About Vijay Sooji</h3>
+            <p>Vijay Sooji (Rava/Semolina) is coarsely milled durum wheat with uniform granules that cook evenly and absorb flavours beautifully. It is the go-to ingredient for quick, wholesome breakfasts across India.</p>
+            <h3>Popular Recipes</h3>
+            <ul>
+              <li>Vegetable Upma (Odia Rava Upma)</li>
+              <li>Sooji Halwa / Sheera</li>
+              <li>Rava Idli and Rava Dosa</li>
+              <li>Sooji Cake and Naankhatai</li>
+              <li>Suji ke Ladoo</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Mandia Detail -->
+        <div class="detail-section fade-in" id="d-mandia">
+          <div class="detail-header" onclick="toggleDetail('d-mandia')">
+            <span><span class="prod-tag">🌰</span> Mandia Powder (Ragi Flour) — Complete Guide</span>
+            <span class="arrow">▼</span>
+          </div>
+          <div class="detail-body">
+            <h3>About Mandia Powder (Ragi Flour)</h3>
+            <p><em>Mandia</em> is the Odia name for Finger Millet (Ragi), one of Odisha's most ancient and nutritious crops. Vijay Mandia Powder is stone-ground from locally sourced finger millet and is a complete nutritional powerhouse.</p>
+            <h3>Why Mandia is Special</h3>
+            <div class="nutrient-pills">
+              <span class="n-pill">🦴 Highest Calcium in any grain</span>
+              <span class="n-pill">🩸 Iron-rich</span>
+              <span class="n-pill">🚫 Gluten-free</span>
+              <span class="n-pill">💊 Amino acids</span>
+            </div>
+            <h3>Traditional Recipes</h3>
+            <ul>
+              <li>Mandia Peja (Ragi Kanji) — traditional Odia porridge</li>
+              <li>Ragi Ladoo with jaggery</li>
+              <li>Mandia Roti (Ragi Chapati)</li>
+              <li>Ragi Malt (energy drink)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Maida Detail -->
+        <div class="detail-section fade-in" id="d-maida">
+          <div class="detail-header" onclick="toggleDetail('d-maida')">
+            <span><span class="prod-tag">🥖</span> Maida (Refined Flour) — Complete Guide</span>
+            <span class="arrow">▼</span>
+          </div>
+          <div class="detail-body">
+            <h3>About Vijay Maida</h3>
+            <p>Vijay Maida is finely milled refined wheat flour with consistent particle size and a bright white appearance. It is ideal for recipes requiring a smooth, light texture.</p>
+            <h3>Best Used For</h3>
+            <ul>
+              <li>Puri, Bhature, and Luchi</li>
+              <li>Cakes, cookies, and pastries</li>
+              <li>Noodles and pasta</li>
+              <li>Samosa and Kachori covering</li>
+              <li>All baked goods</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo">Vijay <span>Food Products</span></a><p>Pure from the Fields of Odisha. Chemical-free flour & grain products from Hakimapada, Angul, Odisha since 1994.</p></div>
+        <div class="footer-col"><h4>Products</h4><ul><li><a href="#sattu">Multigrain Sattu</a></li><li><a href="#atta">Chakki Fresh Atta</a></li><li><a href="#besan">Matar Besan</a></li><li><a href="#sooji">Sooji (Rava)</a></li><li><a href="#mandia">Mandia Powder</a></li><li><a href="#maida">Maida</a></li></ul></div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="wholesale.html">Wholesale</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Contact Us</h4><div class="footer-contact-item"><span class="icon">📍</span><span>Hakimapada, Angul, Odisha – 759122</span></div><div class="footer-contact-item"><span class="icon">📞</span><a href="tel:+919999999999">+91 99999 99999</a></div><div class="footer-contact-item"><span class="icon">✉️</span><a href="mailto:info@vijayfoodproducts.com">info@vijayfoodproducts.com</a></div></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 Vijay Food Products. All rights reserved. Manufactured in Angul, Odisha.</p><p>Made with ❤️ in Odisha</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919999999999?text=Hi%2C%20I%27m%20interested%20in%20Vijay%20Food%20Products" target="_blank" rel="noopener" class="floating-wa" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm4.95 13.44c-.23.63-1.33 1.21-1.84 1.27-.47.06-1.09.08-1.74-.11-.4-.12-.91-.28-1.57-.55-2.75-1.19-4.55-3.96-4.69-4.14-.14-.18-1.1-1.46-1.1-2.79s.69-1.97.95-2.24c.23-.24.5-.3.67-.3l.48.01c.15.01.36-.06.56.43.21.5.72 1.75.78 1.88.07.13.11.28.02.45-.09.17-.14.28-.27.44-.14.16-.29.35-.42.47-.13.13-.27.27-.12.53.16.26.69 1.14 1.49 1.85.73.65 1.35.85 1.54.95.19.1.3.08.41-.05.12-.14.51-.59.65-.8.14-.21.27-.17.46-.1.18.07 1.17.55 1.37.65.2.1.33.15.38.23.05.1.05.57-.17 1.2z"/></svg></a>
+  <button id="backTop" class="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg></button>
+
+  <script src="js/main.js"></script>
+  <script>
+    function toggleDetail(id) {
+      const section = document.getElementById(id);
+      if (!section) return;
+      const header = section.querySelector('.detail-header');
+      const body   = section.querySelector('.detail-body');
+      header.classList.toggle('open');
+      body.classList.toggle('open');
+    }
+    // Scroll to anchor product
+    if (location.hash) {
+      setTimeout(() => {
+        const el = document.querySelector(location.hash);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 400);
+    }
+  </script>
+</body>
+</html>
