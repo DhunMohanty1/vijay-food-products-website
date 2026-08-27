@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /partials/
+
+Sitemap: https://vijay-food-products.vercel.app/sitemap.xml
